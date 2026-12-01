@@ -127,87 +127,24 @@
 <h2 id="support-form">Submit a Support Request</h2>
 <p>Fill out every required field below so we can diagnose your store environment on the first reply.</p>
 
-<form
-  id="caliber-support-form"
-  class="support-form"
-  action="https://formspree.io/f/YOUR_FORMSPREE_ID"
-  method="POST"
-  enctype="multipart/form-data"
->
-  <input type="hidden" name="theme_name" value="Caliber">
-  <input type="hidden" name="theme_version" value="1.0.0">
-  <input type="hidden" id="support-subject-hidden" name="_subject" value="[Caliber v1.0.0 Support] General inquiry">
-
-  <div class="support-form__grid">
-    <div class="form-field">
-      <label class="form-label" for="support-name">Full name <span class="form-required">*</span></label>
-      <input class="form-input" id="support-name" name="name" type="text" autocomplete="name" required placeholder="Alex Morgan">
-    </div>
-
-    <div class="form-field">
-      <label class="form-label" for="support-email">Email address <span class="form-required">*</span></label>
-      <input class="form-input" id="support-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
-    </div>
-  </div>
-
-  <div class="support-form__grid">
-    <div class="form-field">
-      <label class="form-label" for="support-store-url">Shopify store URL <span class="form-required">*</span></label>
-      <input class="form-input" id="support-store-url" name="store_url" type="text" required placeholder="your-store.myshopify.com">
-      <span class="form-help">Include your <code>.myshopify.com</code> domain (and storefront password if your store is password-protected).</span>
-    </div>
-
-    <div class="form-field">
-      <label class="form-label" for="support-theme-version">Theme &amp; version <span class="form-required">*</span></label>
-      <input class="form-input" id="support-theme-version" name="theme_display" type="text" value="Caliber v1.0.0" required readonly>
-    </div>
-  </div>
-
-  <div class="support-form__grid">
-    <div class="form-field">
-      <label class="form-label" for="support-preset">Active preset <span class="form-required">*</span></label>
-      <select class="form-select" id="support-preset" name="preset" required>
-        <option value="Caliber">Caliber (Hardware / Industrial)</option>
-        <option value="Piston">Piston (Auto / OEM)</option>
-        <option value="Customized">Customized preset</option>
-      </select>
-    </div>
-
-    <div class="form-field">
-      <label class="form-label" for="support-category">Issue category <span class="form-required">*</span></label>
-      <select class="form-select" id="support-category" name="category" required>
-        <option value="theme-bug">Bug or layout issue</option>
-        <option value="specs-pdfs">Technical specs or PDF setup</option>
-        <option value="filters-search">Collection filters, swatches, or search</option>
-        <option value="quick-order">Quick Order or Bulk SKU paste</option>
-        <option value="design-settings">Colors, typography, or theme settings</option>
-        <option value="theme-update">Theme update question</option>
-      </select>
-    </div>
-  </div>
-
-  <div class="form-field">
-    <label class="form-label" for="support-page-url">Affected page URL or SKU (optional)</label>
-    <input class="form-input" id="support-page-url" name="affected_url" type="text" placeholder="https://your-store.com/products/example-part">
-  </div>
-
-  <div class="form-field">
-    <label class="form-label" for="support-attachment">Screenshot or file attachment (optional)</label>
-    <input class="form-input" id="support-attachment" name="attachment" type="file" accept="image/*,.pdf,.txt,.csv">
-    <span class="form-help">Attach a screenshot or sample CSV if helpful (if your connected free form endpoint limits file uploads, paste a shared image link inside the description below).</span>
-  </div>
-
-  <div class="form-field">
-    <label class="form-label" for="support-description">Detailed description <span class="form-required">*</span></label>
-    <textarea class="form-textarea" id="support-description" name="description" required placeholder="Describe the expected behavior, what is happening instead, browser/device used, and any storefront password if applicable."></textarea>
-  </div>
-
-  <div id="support-form-status" class="form-status" hidden role="status" aria-live="polite"></div>
-
-  <div>
-    <button type="submit" class="btn-primary">Send support request</button>
-  </div>
-</form>
+<div class="tally-embed-card">
+  <iframe
+    data-tally-src="https://tally.so/embed/0V6O9j?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+    src="https://tally.so/embed/0V6O9j?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+    loading="lazy"
+    width="100%"
+    height="920"
+    frameborder="0"
+    marginheight="0"
+    marginwidth="0"
+    title="Caliber Theme Support Request"
+  ></iframe>
+  <p class="tally-embed-fallback">
+    Having trouble loading the form?
+    <a href="https://tally.so/r/0V6O9j" target="_blank" rel="noopener noreferrer">Open the support form directly in a new tab</a>.
+  </p>
+</div>
+<script async src="https://tally.so/widgets/embed.js"></script>
       <nav class="doc-pager" aria-label="Guide pagination">
         <a class="pager-link" href="../changelog/">
           <span class="pager-link__dir">Previous</span>
