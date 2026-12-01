@@ -1,0 +1,324 @@
+[
+  {
+    "title": "Caliber Theme Documentation",
+    "section": "Caliber v1.0.0 · Theme Guide",
+    "url": "index.html",
+    "keywords": "Caliber Piston overview quick start presets Hardware Auto Lots 500+",
+    "excerpt": "Complete setup and operations manual for Caliber—an Online Store 2.0 Shopify theme built for 500+ SKU hardware, industrial supply, and automotive aftermarket catalogs."
+  },
+  {
+    "title": "Two Presets Included: Caliber & Piston",
+    "section": "Caliber Theme Documentation",
+    "url": "index.html#presets-overview",
+    "keywords": "Caliber Piston overview quick start presets Hardware Auto Lots 500+ Two Presets Included: Caliber & Piston",
+    "excerpt": "Section in Caliber Theme Documentation"
+  },
+  {
+    "title": "5-Step Quick Start After Installation",
+    "section": "Caliber Theme Documentation",
+    "url": "index.html#five-step-quickstart",
+    "keywords": "Caliber Piston overview quick start presets Hardware Auto Lots 500+ 5-Step Quick Start After Installation",
+    "excerpt": "Section in Caliber Theme Documentation"
+  },
+  {
+    "title": "Explore the Documentation",
+    "section": "Caliber Theme Documentation",
+    "url": "index.html#core-guides",
+    "keywords": "Caliber Piston overview quick start presets Hardware Auto Lots 500+ Explore the Documentation",
+    "excerpt": "Section in Caliber Theme Documentation"
+  },
+  {
+    "title": "Image Sizes &amp; Media Guide",
+    "section": "02 · Media & Performance",
+    "url": "media-guide/",
+    "keywords": "image sizes aspect ratio dimensions CLS layout shift hero product card hotspots before after logo favicon",
+    "excerpt": "Caliber reserves explicit media container geometry before images finish loading, preventing layout shifts across mixed catalog photography."
+  },
+  {
+    "title": "Recommended Dimensions by Section & Block",
+    "section": "Image Sizes &amp; Media Guide",
+    "url": "media-guide/#recommended-dimensions",
+    "keywords": "image sizes aspect ratio dimensions CLS layout shift hero product card hotspots before after logo favicon Recommended Dimensions by Section & Block",
+    "excerpt": "Section in Image Sizes &amp; Media Guide"
+  },
+  {
+    "title": "How to Maintain CLS ≈ 0 with Mixed Supplier Photography",
+    "section": "Image Sizes &amp; Media Guide",
+    "url": "media-guide/#zero-cls-mixed-photos",
+    "keywords": "image sizes aspect ratio dimensions CLS layout shift hero product card hotspots before after logo favicon How to Maintain CLS ≈ 0 with Mixed Supplier Photography",
+    "excerpt": "Section in Image Sizes &amp; Media Guide"
+  },
+  {
+    "title": "Focal Points, Video & 3D Models",
+    "section": "Image Sizes &amp; Media Guide",
+    "url": "media-guide/#focal-points-rich-media",
+    "keywords": "image sizes aspect ratio dimensions CLS layout shift hero product card hotspots before after logo favicon Focal Points, Video & 3D Models",
+    "excerpt": "Section in Image Sizes &amp; Media Guide"
+  },
+  {
+    "title": "Design System: Color Schemes &amp; Typography",
+    "section": "03 · Design System",
+    "url": "design-system/",
+    "keywords": "color scheme group typography font_picker Inter Manrope Plus Jakarta Sans Custom CSS layout geometry radii WCAG contrast",
+    "excerpt": "Customize colors, fonts, spacing, and corner geometry globally from Theme settings without modifying theme code."
+  },
+  {
+    "title": "Editing Color Schemes (color_scheme_group)",
+    "section": "Design System: Color Schemes &amp; Typography",
+    "url": "design-system/#color-schemes",
+    "keywords": "color scheme group typography font_picker Inter Manrope Plus Jakarta Sans Custom CSS layout geometry radii WCAG contrast Editing Color Schemes (color_scheme_group)",
+    "excerpt": "Section in Design System: Color Schemes &amp; Typography"
+  },
+  {
+    "title": "Typography & Tabular Numbers",
+    "section": "Design System: Color Schemes &amp; Typography",
+    "url": "design-system/#typography",
+    "keywords": "color scheme group typography font_picker Inter Manrope Plus Jakarta Sans Custom CSS layout geometry radii WCAG contrast Typography & Tabular Numbers",
+    "excerpt": "Section in Design System: Color Schemes &amp; Typography"
+  },
+  {
+    "title": "Layout and Geometry",
+    "section": "Design System: Color Schemes &amp; Typography",
+    "url": "design-system/#layout-geometry",
+    "keywords": "color scheme group typography font_picker Inter Manrope Plus Jakarta Sans Custom CSS layout geometry radii WCAG contrast Layout and Geometry",
+    "excerpt": "Section in Design System: Color Schemes &amp; Typography"
+  },
+  {
+    "title": "Using Shopify's Native Custom CSS (Update-Safe)",
+    "section": "Design System: Color Schemes &amp; Typography",
+    "url": "design-system/#native-custom-css",
+    "keywords": "color scheme group typography font_picker Inter Manrope Plus Jakarta Sans Custom CSS layout geometry radii WCAG contrast Using Shopify's Native Custom CSS (Update-Safe)",
+    "excerpt": "Section in Design System: Color Schemes &amp; Typography"
+  },
+  {
+    "title": "Large Catalogs (500+ SKUs), Filters &amp; Search",
+    "section": "04 · Catalog & Discovery",
+    "url": "catalog-search-filters/",
+    "keywords": "collection catalog columns mobile list view pagination load more infinite scroll subcollections 5000 limit predictive search SKU Search and Discovery swatches",
+    "excerpt": "Built to keep 500+ SKU collections scannable on mobile and desktop without layout jumps or slow client-side filtering."
+  },
+  {
+    "title": "Fixed Columns & Technical Product Cards",
+    "section": "Large Catalogs (500+ SKUs), Filters &amp; Search",
+    "url": "catalog-search-filters/#grid-columns-cards",
+    "keywords": "collection catalog columns mobile list view pagination load more infinite scroll subcollections 5000 limit predictive search SKU Search and Discovery swatches Fixed Columns & Technical Product Cards",
+    "excerpt": "Section in Large Catalogs (500+ SKUs), Filters &amp; Search"
+  },
+  {
+    "title": "Grid / List Toggle & Pagination Modes",
+    "section": "Large Catalogs (500+ SKUs), Filters &amp; Search",
+    "url": "catalog-search-filters/#grid-list-pagination",
+    "keywords": "collection catalog columns mobile list view pagination load more infinite scroll subcollections 5000 limit predictive search SKU Search and Discovery swatches Grid / List Toggle & Pagination Modes",
+    "excerpt": "Section in Large Catalogs (500+ SKUs), Filters &amp; Search"
+  },
+  {
+    "title": "Subcollections & Shopify's 5,000-Product Filter Limit",
+    "section": "Large Catalogs (500+ SKUs), Filters &amp; Search",
+    "url": "catalog-search-filters/#subcollections-limit",
+    "keywords": "collection catalog columns mobile list view pagination load more infinite scroll subcollections 5000 limit predictive search SKU Search and Discovery swatches Subcollections & Shopify's 5,000-Product Filter Limit",
+    "excerpt": "Section in Large Catalogs (500+ SKUs), Filters &amp; Search"
+  },
+  {
+    "title": "Predictive Search by SKU, MPN & Barcode",
+    "section": "Large Catalogs (500+ SKUs), Filters &amp; Search",
+    "url": "catalog-search-filters/#sku-predictive-search",
+    "keywords": "collection catalog columns mobile list view pagination load more infinite scroll subcollections 5000 limit predictive search SKU Search and Discovery swatches Predictive Search by SKU, MPN & Barcode",
+    "excerpt": "Section in Large Catalogs (500+ SKUs), Filters &amp; Search"
+  },
+  {
+    "title": "Configuring Shopify Search & Discovery",
+    "section": "Large Catalogs (500+ SKUs), Filters &amp; Search",
+    "url": "catalog-search-filters/#search-and-discovery",
+    "keywords": "collection catalog columns mobile list view pagination load more infinite scroll subcollections 5000 limit predictive search SKU Search and Discovery swatches Configuring Shopify Search & Discovery",
+    "excerpt": "Section in Large Catalogs (500+ SKUs), Filters &amp; Search"
+  },
+  {
+    "title": "Technical Specs Table &amp; Downloadable PDFs",
+    "section": "05 · Technical Data",
+    "url": "specs-and-pdfs/",
+    "keywords": "Technical specifications PDF documentation metafields custom.mpn specs.rows specs.documents specs.external_documents file_reference Dynamic Sources",
+    "excerpt": "Replace fragile HTML tables pasted inside product descriptions with structured, filterable metafields and clean PDF downloads."
+  },
+  {
+    "title": "How the Technical Specifications Block Works",
+    "section": "Technical Specs Table &amp; Downloadable PDFs",
+    "url": "specs-and-pdfs/#hybrid-specs-overview",
+    "keywords": "Technical specifications PDF documentation metafields custom.mpn specs.rows specs.documents specs.external_documents file_reference Dynamic Sources How the Technical Specifications Block Works",
+    "excerpt": "Section in Technical Specs Table &amp; Downloadable PDFs"
+  },
+  {
+    "title": "Source A: Discrete Metafields & Native Tokens",
+    "section": "Technical Specs Table &amp; Downloadable PDFs",
+    "url": "specs-and-pdfs/#source-a-mapping",
+    "keywords": "Technical specifications PDF documentation metafields custom.mpn specs.rows specs.documents specs.external_documents file_reference Dynamic Sources Source A: Discrete Metafields & Native Tokens",
+    "excerpt": "Section in Technical Specs Table &amp; Downloadable PDFs"
+  },
+  {
+    "title": "Source B: JSON Specification Rows (specs.rows)",
+    "section": "Technical Specs Table &amp; Downloadable PDFs",
+    "url": "specs-and-pdfs/#source-b-json",
+    "keywords": "Technical specifications PDF documentation metafields custom.mpn specs.rows specs.documents specs.external_documents file_reference Dynamic Sources Source B: JSON Specification Rows (specs.rows)",
+    "excerpt": "Section in Technical Specs Table &amp; Downloadable PDFs"
+  },
+  {
+    "title": "Setting Up PDF Documentation (pdf-downloads)",
+    "section": "Technical Specs Table &amp; Downloadable PDFs",
+    "url": "specs-and-pdfs/#pdf-downloads-setup",
+    "keywords": "Technical specifications PDF documentation metafields custom.mpn specs.rows specs.documents specs.external_documents file_reference Dynamic Sources Setting Up PDF Documentation (pdf-downloads)",
+    "excerpt": "Section in Technical Specs Table &amp; Downloadable PDFs"
+  },
+  {
+    "title": "Side-by-Side Technical Comparator",
+    "section": "06 · Product Comparison",
+    "url": "product-comparator/",
+    "keywords": "product comparison drawer compare dock show differences only up to 5 products 20 rows metafields",
+    "excerpt": "Let buyers compare up to 5 tools or replacement parts side by side using the exact same specification fields as your product pages."
+  },
+  {
+    "title": "1. Enable Global Comparison Settings",
+    "section": "Side-by-Side Technical Comparator",
+    "url": "product-comparator/#enable-comparator",
+    "keywords": "product comparison drawer compare dock show differences only up to 5 products 20 rows metafields 1. Enable Global Comparison Settings",
+    "excerpt": "Section in Side-by-Side Technical Comparator"
+  },
+  {
+    "title": "2. Configure the Product Comparison Drawer Section",
+    "section": "Side-by-Side Technical Comparator",
+    "url": "product-comparator/#configure-compare-drawer",
+    "keywords": "product comparison drawer compare dock show differences only up to 5 products 20 rows metafields 2. Configure the Product Comparison Drawer Section",
+    "excerpt": "Section in Side-by-Side Technical Comparator"
+  },
+  {
+    "title": "3. How Buyers Use the Comparator",
+    "section": "Side-by-Side Technical Comparator",
+    "url": "product-comparator/#buyer-workflow",
+    "keywords": "product comparison drawer compare dock show differences only up to 5 products 20 rows metafields 3. How Buyers Use the Comparator",
+    "excerpt": "Section in Side-by-Side Technical Comparator"
+  },
+  {
+    "title": "Quick Order (List &amp; Bulk SKU, qty Paste)",
+    "section": "07 · B2B & Bulk Ordering",
+    "url": "quick-order/",
+    "keywords": "Quick order page.quick-order Bulk SKU paste CSV Excel tab semicolon quantity_rule quantity_price_breaks PO note",
+    "excerpt": "Streamline shop replenishment and wholesale ordering with a dedicated Quick Order page supporting both interactive tables and spreadsheet pasting."
+  },
+  {
+    "title": "1. Assign the page.quick-order Template",
+    "section": "Quick Order (List &amp; Bulk SKU, qty Paste)",
+    "url": "quick-order/#create-quick-order-page",
+    "keywords": "Quick order page.quick-order Bulk SKU paste CSV Excel tab semicolon quantity_rule quantity_price_breaks PO note 1. Assign the page.quick-order Template",
+    "excerpt": "Section in Quick Order (List &amp; Bulk SKU, qty Paste)"
+  },
+  {
+    "title": "2. Configure Quick Order Modes & Sources",
+    "section": "Quick Order (List &amp; Bulk SKU, qty Paste)",
+    "url": "quick-order/#quick-order-settings",
+    "keywords": "Quick order page.quick-order Bulk SKU paste CSV Excel tab semicolon quantity_rule quantity_price_breaks PO note 2. Configure Quick Order Modes & Sources",
+    "excerpt": "Section in Quick Order (List &amp; Bulk SKU, qty Paste)"
+  },
+  {
+    "title": "3. Bulk SKU Paste Format (Excel / Google Sheets / CSV)",
+    "section": "Quick Order (List &amp; Bulk SKU, qty Paste)",
+    "url": "quick-order/#bulk-sku-paste",
+    "keywords": "Quick order page.quick-order Bulk SKU paste CSV Excel tab semicolon quantity_rule quantity_price_breaks PO note 3. Bulk SKU Paste Format (Excel / Google Sheets / CSV)",
+    "excerpt": "Section in Quick Order (List &amp; Bulk SKU, qty Paste)"
+  },
+  {
+    "title": "4. Native B2B Quantity Rules, Volume Pricing & PO Notes",
+    "section": "Quick Order (List &amp; Bulk SKU, qty Paste)",
+    "url": "quick-order/#b2b-rules-po",
+    "keywords": "Quick order page.quick-order Bulk SKU paste CSV Excel tab semicolon quantity_rule quantity_price_breaks PO note 4. Native B2B Quantity Rules, Volume Pricing & PO Notes",
+    "excerpt": "Section in Quick Order (List &amp; Bulk SKU, qty Paste)"
+  },
+  {
+    "title": "Product Page, Merchandising &amp; Internationalization",
+    "section": "08 · PDP, Merchandising & i18n",
+    "url": "product-merchandising-i18n/",
+    "keywords": "Combined Listings Pickup availability Inventory status Pre-order Back in stock Countdown banner ISO Image hotspots Before and after shopify-account Follow on Shop RTL translations",
+    "excerpt": "Configure conversion blocks, interactive diagrams, honest urgency indicators, Shopify Customer Accounts, and multi-language RTL support."
+  },
+  {
+    "title": "Product Page Blocks & Conversion Controls",
+    "section": "Product Page, Merchandising &amp; Internationalization",
+    "url": "product-merchandising-i18n/#pdp-features",
+    "keywords": "Combined Listings Pickup availability Inventory status Pre-order Back in stock Countdown banner ISO Image hotspots Before and after shopify-account Follow on Shop RTL translations Product Page Blocks & Conversion Controls",
+    "excerpt": "Section in Product Page, Merchandising &amp; Internationalization"
+  },
+  {
+    "title": "Honest Stock, Pre-Order, Back-in-Stock & Real Countdowns",
+    "section": "Product Page, Merchandising &amp; Internationalization",
+    "url": "product-merchandising-i18n/#honest-urgency",
+    "keywords": "Combined Listings Pickup availability Inventory status Pre-order Back in stock Countdown banner ISO Image hotspots Before and after shopify-account Follow on Shop RTL translations Honest Stock, Pre-Order, Back-in-Stock & Real Countdowns",
+    "excerpt": "Section in Product Page, Merchandising &amp; Internationalization"
+  },
+  {
+    "title": "Interactive Sections & Overlays",
+    "section": "Product Page, Merchandising &amp; Internationalization",
+    "url": "product-merchandising-i18n/#interactive-merchandising",
+    "keywords": "Combined Listings Pickup availability Inventory status Pre-order Back in stock Countdown banner ISO Image hotspots Before and after shopify-account Follow on Shop RTL translations Interactive Sections & Overlays",
+    "excerpt": "Section in Product Page, Merchandising &amp; Internationalization"
+  },
+  {
+    "title": "Customer Accounts, Markets, EU Locales & RTL",
+    "section": "Product Page, Merchandising &amp; Internationalization",
+    "url": "product-merchandising-i18n/#accounts-i18n-rtl",
+    "keywords": "Combined Listings Pickup availability Inventory status Pre-order Back in stock Countdown banner ISO Image hotspots Before and after shopify-account Follow on Shop RTL translations Customer Accounts, Markets, EU Locales & RTL",
+    "excerpt": "Section in Product Page, Merchandising &amp; Internationalization"
+  },
+  {
+    "title": "Updating Your Theme &amp; Troubleshooting",
+    "section": "09 · Updates & FAQ",
+    "url": "updating-and-troubleshooting/",
+    "keywords": "updating theme backup FAQ troubleshooting swatches missing 5000 filter limit CSV metafields dirty HTML tables Bulk SKU fitment",
+    "excerpt": "Keep your store up to date safely and resolve common Shopify catalog, metafield, and filter questions in minutes."
+  },
+  {
+    "title": "How Updating Works on the Shopify Theme Store",
+    "section": "Updating Your Theme &amp; Troubleshooting",
+    "url": "updating-and-troubleshooting/#updating-theme",
+    "keywords": "updating theme backup FAQ troubleshooting swatches missing 5000 filter limit CSV metafields dirty HTML tables Bulk SKU fitment How Updating Works on the Shopify Theme Store",
+    "excerpt": "Section in Updating Your Theme &amp; Troubleshooting"
+  },
+  {
+    "title": "Troubleshooting & Frequently Asked Questions",
+    "section": "Updating Your Theme &amp; Troubleshooting",
+    "url": "updating-and-troubleshooting/#troubleshooting-faq",
+    "keywords": "updating theme backup FAQ troubleshooting swatches missing 5000 filter limit CSV metafields dirty HTML tables Bulk SKU fitment Troubleshooting & Frequently Asked Questions",
+    "excerpt": "Section in Updating Your Theme &amp; Troubleshooting"
+  },
+  {
+    "title": "Changelog",
+    "section": "10 · Release Notes",
+    "url": "changelog/",
+    "keywords": "changelog v1.0.0 initial release Caliber Piston features",
+    "excerpt": "Version history and release notes for the Caliber Shopify Theme Store package."
+  },
+  {
+    "title": "Version 1.0.0 — Initial Release",
+    "section": "Changelog",
+    "url": "changelog/#v1-0-0",
+    "keywords": "changelog v1.0.0 initial release Caliber Piston features Version 1.0.0 — Initial Release",
+    "excerpt": "Section in Changelog"
+  },
+  {
+    "title": "Support &amp; Contact",
+    "section": "11 · Merchant Support",
+    "url": "support/",
+    "keywords": "support policy SLA business hours contact form Formspree Tally bug report",
+    "excerpt": "Direct technical support for verified Caliber theme issues and native configuration questions."
+  },
+  {
+    "title": "Support Scope & Response Hours",
+    "section": "Support &amp; Contact",
+    "url": "support/#support-policy",
+    "keywords": "support policy SLA business hours contact form Formspree Tally bug report Support Scope & Response Hours",
+    "excerpt": "Section in Support &amp; Contact"
+  },
+  {
+    "title": "Submit a Support Request",
+    "section": "Support &amp; Contact",
+    "url": "support/#support-form",
+    "keywords": "support policy SLA business hours contact form Formspree Tally bug report Submit a Support Request",
+    "excerpt": "Section in Support &amp; Contact"
+  }
+]

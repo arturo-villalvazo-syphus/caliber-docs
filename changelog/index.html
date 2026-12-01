@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Changelog — Caliber Shopify Theme Documentation</title>
+  <meta name="description" content="Release history and version notes for the Caliber Shopify theme.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/docs.css">
+  <script src="../assets/docs.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="site-header__left">
+        <button
+          type="button"
+          class="nav-toggle"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/>
+          </svg>
+        </button>
+
+        <a class="brand-link" href="../">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>Caliber Docs</span>
+        </a>
+        <span class="version-pill">v1.0.0</span>
+      </div>
+
+      <div class="site-header__actions">
+        <button type="button" class="search-trigger" data-search-open aria-label="Search documentation">
+          <span style="display:inline-flex;align-items:center;gap:0.45rem;">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+            </svg>
+            <span class="search-trigger__label">Search docs...</span>
+          </span>
+          <span class="kbd">Ctrl K</span>
+        </button>
+        <a class="header-support-link" href="../support/">Support</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" data-sidebar data-open="false" aria-label="Documentation navigation">
+      <div class="sidebar-group">
+        <p class="sidebar-group__title">Getting Started</p>
+        <ul class="sidebar-nav">
+          <li><a class="sidebar-link" href="../index.html">Overview & Quick Start</a></li>
+          <li><a class="sidebar-link" href="../media-guide/">Image Sizes & Media Guide</a></li>
+          <li><a class="sidebar-link" href="../design-system/">Color Schemes & Typography</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-group">
+        <p class="sidebar-group__title">Catalog & B2B Features</p>
+        <ul class="sidebar-nav">
+          <li><a class="sidebar-link" href="../catalog-search-filters/">Large Catalogs, Filters & Search</a></li>
+          <li><a class="sidebar-link" href="../specs-and-pdfs/">Technical Specs & PDFs</a></li>
+          <li><a class="sidebar-link" href="../product-comparator/">Side-by-Side Comparator</a></li>
+          <li><a class="sidebar-link" href="../quick-order/">Quick Order & Bulk SKU Paste</a></li>
+          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising & i18n</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-group">
+        <p class="sidebar-group__title">Maintenance & Support</p>
+        <ul class="sidebar-nav">
+          <li><a class="sidebar-link" href="../updating-and-troubleshooting/">Updating & Troubleshooting</a></li>
+          <li><a class="sidebar-link" href="../changelog/" aria-current="page">Changelog</a></li>
+          <li><a class="sidebar-link" href="../support/">Support & Contact</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main id="main-content" class="docs-main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../">Caliber Docs</a>
+        <span aria-hidden="true">/</span>
+        <span>Changelog</span>
+      </nav>
+      <span class="doc-eyebrow">10 · Release Notes</span>
+      <h1>Changelog</h1>
+      <p class="doc-lead">Version history and release notes for the Caliber Shopify Theme Store package.</p>
+      <h2 id="v1-0-0">Version 1.0.0 — Initial Release</h2>
+<p><strong>Release status:</strong> Initial Shopify Theme Store submission baseline for <strong>Caliber</strong> (parent theme &amp; Hardware preset) and <strong>Piston</strong> (Auto preset).</p>
+
+<h3>Highlights</h3>
+<ul>
+  <li><strong>Online Store 2.0 &amp; Theme Blocks Architecture:</strong> Modular sections and reusable Theme Blocks with native <code>@app</code> and <code>Custom Liquid</code> extensibility across templates.</li>
+  <li><strong>Two Industry-Calibrated Presets:</strong> <strong>Caliber</strong> (Hardware / Industrial, <code>Inter</code>, sharp geometry, 1:1 pedestals) and <strong>Piston</strong> (Auto / OEM, <code>Manrope</code> + <code>Plus Jakarta Sans</code>, rounded geometry, 4:3 pedestals) with 6 WCAG-verified color schemes each.</li>
+  <li><strong>Hybrid 3-Source Technical Specifications &amp; PDFs:</strong> Supports discrete filterable metafields + native variant tokens, <code>specs.rows</code> JSON, <code>specs.metaobject_rows</code>, Dynamic Sources, Shopify Files (<code>specs.documents</code>), and external CDN JSON PDFs (<code>specs.external_documents</code>).</li>
+  <li><strong>Side-by-Side Technical Comparator:</strong> Compare up to 5 products with sticky attribute column, automatic <code>—</code> alignment, <strong>Show differences only</strong> filter, and direct add-to-cart.</li>
+  <li><strong>Large-Catalog Performance (CLS ≈ 0):</strong> Fixed aspect-ratio media pedestals, Grid/List toggle, Classic/Load More/Infinite Scroll pagination with URL history restoration, subcollection pills, and SKU/barcode predictive search.</li>
+  <li><strong>Quick Order &amp; Bulk SKU Paste:</strong> Dedicated <code>page.quick-order</code> template with live catalog table, 2-step exact SKU/barcode spreadsheet validation, and native enforcement of <code>quantity_rule</code> and <code>quantity_price_breaks</code>.</li>
+  <li><strong>Merchandising, Accessibility &amp; Global Readiness:</strong> Combined Listings, Local Pickup, honest stock/pre-order/back-in-stock, ISO countdowns, Image hotspots, Before &amp; After slider, <code>&lt;shopify-account&gt;</code>, Follow on Shop, EU translations (<code>en</code>, <code>es</code>, <code>fr</code>, <code>de</code>, <code>it</code>), full RTL support, and complete no-JavaScript fallbacks.</li>
+</ul>
+      <nav class="doc-pager" aria-label="Guide pagination">
+        <a class="pager-link" href="../updating-and-troubleshooting/">
+          <span class="pager-link__dir">Previous</span>
+          <span class="pager-link__title">Updating & Troubleshooting</span>
+        </a>
+        <a class="pager-link pager-link--next" href="../support/">
+          <span class="pager-link__dir">Next</span>
+          <span class="pager-link__title">Support & Contact</span>
+        </a>
+      </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page">
+      <p class="docs-toc__title">On this page</p>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="#v1-0-0">Version 1.0.0 — Initial Release</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Syphus</div>
+      <div class="site-footer__links">
+        <a href="../">Overview</a>
+        <a href="../specs-and-pdfs/">Specs &amp; PDFs</a>
+        <a href="../updating-and-troubleshooting/">Troubleshooting</a>
+        <a href="../changelog/">Changelog</a>
+        <a href="../support/">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="docs-search-dialog" class="search-dialog" aria-labelledby="docs-search-label">
+    <div class="search-dialog__header">
+      <label id="docs-search-label" class="visually-hidden" for="docs-search-input">Search Caliber documentation</label>
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+        <circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M12.25 12.25L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+      </svg>
+      <input
+        id="docs-search-input"
+        class="search-dialog__input"
+        type="search"
+        placeholder="Search sections, metafields, Bulk SKU, aspect ratio..."
+        autocomplete="off"
+      >
+      <button type="button" class="search-dialog__close" data-search-close>Esc</button>
+    </div>
+    <div id="docs-search-results" class="search-dialog__results" role="listbox" aria-label="Search results"></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Technical Specs Table & Downloadable PDFs — Caliber Docs</title>
+  <meta name="description" content="Step-by-step setup for Caliber hybrid 3-source Technical specifications block and PDF documentation downloads without duplicating data.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/docs.css">
+  <script src="../assets/docs.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="site-header__left">
+        <button
+          type="button"
+          class="nav-toggle"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/>
+          </svg>
+        </button>
+
+        <a class="brand-link" href="../">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>Caliber Docs</span>
+        </a>
+        <span class="version-pill">v1.0.0</span>
+      </div>
+
+      <div class="site-header__actions">
+        <button type="button" class="search-trigger" data-search-open aria-label="Search documentation">
+          <span style="display:inline-flex;align-items:center;gap:0.45rem;">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+            </svg>
+            <span class="search-trigger__label">Search docs...</span>
+          </span>
+          <span class="kbd">Ctrl K</span>
+        </button>
+        <a class="header-support-link" href="../support/">Support</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" data-sidebar data-open="false" aria-label="Documentation navigation">
+      <div class="sidebar-group">
+        <p class="sidebar-group__title">Getting Started</p>
+        <ul class="sidebar-nav">
+          <li><a class="sidebar-link" href="../index.html">Overview & Quick Start</a></li>
+          <li><a class="sidebar-link" href="../media-guide/">Image Sizes & Media Guide</a></li>
+          <li><a class="sidebar-link" href="../design-system/">Color Schemes & Typography</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-group">
+        <p class="sidebar-group__title">Catalog & B2B Features</p>
+        <ul class="sidebar-nav">
+          <li><a class="sidebar-link" href="../catalog-search-filters/">Large Catalogs, Filters & Search</a></li>
+          <li><a class="sidebar-link" href="../specs-and-pdfs/" aria-current="page">Technical Specs & PDFs</a></li>
+          <li><a class="sidebar-link" href="../product-comparator/">Side-by-Side Comparator</a></li>
+          <li><a class="sidebar-link" href="../quick-order/">Quick Order & Bulk SKU Paste</a></li>
+          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising & i18n</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-group">
+        <p class="sidebar-group__title">Maintenance & Support</p>
+        <ul class="sidebar-nav">
+          <li><a class="sidebar-link" href="../updating-and-troubleshooting/">Updating & Troubleshooting</a></li>
+          <li><a class="sidebar-link" href="../changelog/">Changelog</a></li>
+          <li><a class="sidebar-link" href="../support/">Support & Contact</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main id="main-content" class="docs-main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../">Caliber Docs</a>
+        <span aria-hidden="true">/</span>
+        <span>Technical Specs Table &amp; Downloadable PDFs</span>
+      </nav>
+      <span class="doc-eyebrow">05 · Technical Data</span>
+      <h1>Technical Specs Table &amp; Downloadable PDFs</h1>
+      <p class="doc-lead">Replace fragile HTML tables pasted inside product descriptions with structured, filterable metafields and clean PDF downloads.</p>
+      <h2 id="hybrid-specs-overview">How the Technical Specifications Block Works</h2>
+<p>The <strong>Technical specifications</strong> block (available inside <strong>Product information</strong> and <strong>Featured product</strong>) reads from three native sources in priority order—never requiring third-party apps or custom metaobject type definitions:</p>
+<ul>
+  <li><strong>Source A (Recommended):</strong> Discrete product/variant metafields + built-in Shopify variant tokens mapped in <strong>Specification metafield mappings</strong>. Because these are discrete metafields, you can reuse the exact same fields as faceted filters in <strong>Search &amp; Discovery</strong>.</li>
+  <li><strong>Source B (JSON rows):</strong> A <code>json</code> metafield (default <code>specs.rows</code>) for deep, product-specific attribute tables imported from an ERP or PIM.</li>
+  <li><strong>Source C (Metaobject list):</strong> A <code>list.metaobject_reference</code> metafield (default <code>specs.metaobject_rows</code>) pointing to entries with <code>group</code>, <code>label</code>, <code>value</code>, and optional <code>unit</code> fields.</li>
+  <li><strong>Dynamic Source row:</strong> Optional single row bound via <strong>Dynamic source specification label</strong> and <strong>Dynamic source specification value</strong>.</li>
+</ul>
+
+<div class="callout callout--info">
+  <span class="callout__title">Clean Collapse When Empty</span>
+  <p>On the live storefront, if a product has zero populated specification values, the <strong>Technical specifications</strong> and <strong>PDF documentation</strong> blocks collapse to <code>0px</code> with no orphan headings. Inside the Theme Editor, Caliber shows an educational setup guide instead.</p>
+</div>
+
+<h2 id="source-a-mapping">Source A: Discrete Metafields &amp; Native Tokens</h2>
+<ol>
+  <li>In Shopify Admin, go to <strong>Settings → Custom data → Products</strong> (and optionally <strong>Variants</strong>—if a metafield exists on the selected variant, Caliber automatically uses the variant value first and falls back to the product value).</li>
+  <li>Create definitions such as <code>custom.mpn</code> (Single line text), <code>custom.voltage</code> (Single line text), <code>custom.drive_size</code> (Single line text), <code>custom.tool_only</code> (True or false), or <code>custom.oem_numbers</code> (List of single line text values).</li>
+  <li>Open <strong>Product information → Technical specifications → Specification metafield mappings</strong> and enter one rule per line (up to 25 lines) using <code>Group | Label : namespace.key</code> or <code>Label | namespace.key</code>.</li>
+</ol>
+
+<p><strong>Built-in native tokens supported:</strong> <code>variant.sku</code>, <code>variant.barcode</code>, <code>variant.weight_in_unit</code>, <code>product.vendor</code>, and <code>product.type</code>. When the buyer switches variants on a product page, Caliber refreshes the specification table dynamically.</p>
+
+<div class="code-block">
+  <div class="code-block__header">
+    <span>Copy-Paste Mapping · Hardware (Caliber)</span>
+    <button type="button" class="code-block__copy" data-copy-btn>Copy</button>
+  </div>
+  <pre><code>Identification | Part Number (SKU) : variant.sku
+Identification | MPN : custom.mpn
+Identification | Barcode (UPC/EAN) : variant.barcode
+Electrical | Voltage : custom.voltage
+Electrical | Power source : custom.power_source
+Dimensions | Overall length : custom.overall_length
+Dimensions | Drive size : custom.drive_size
+Dimensions | Measurement system : custom.system_of_measurement
+Physical | Material : custom.material
+Physical | Finish : custom.finish
+Physical | Tool only : custom.tool_only
+Physical | Weight : variant.weight_in_unit</code></pre>
+</div>
+
+<div class="code-block">
+  <div class="code-block__header">
+    <span>Copy-Paste Mapping · Auto (Piston)</span>
+    <button type="button" class="code-block__copy" data-copy-btn>Copy</button>
+  </div>
+  <pre><code>Identification | Part Number (SKU) : variant.sku
+Identification | MPN : custom.mpn
+Identification | OEM Cross-Reference : custom.oem_numbers
+Identification | Barcode : variant.barcode
+Classification | Part Tier : custom.part_tier
+Fitment | Position : custom.position
+Geometry | Bolt Pattern : custom.bolt_pattern
+Geometry | Wheel Diameter : custom.wheel_diameter
+Construction | Material : custom.material
+Construction | Finish : custom.finish
+Compliance | Emissions Compliant : custom.emissions_compliant
+Physical | Weight : variant.weight_in_unit</code></pre>
+</div>
+
+<h2 id="source-b-json">Source B: JSON Specification Rows (<code>specs.rows</code>)</h2>
+<p>For highly specialized machinery or assemblies with 15–30 non-filterable attributes, create a Product metafield with namespace/key <code>specs.rows</code> and type <strong>JSON</strong>. Paste an array of objects with <code>group</code>, <code>label</code>, <code>value</code>, and optional <code>unit</code>:</p>
+
+<div class="code-block">
+  <div class="code-block__header">
+    <span>Example JSON · specs.rows</span>
+    <button type="button" class="code-block__copy" data-copy-btn>Copy</button>
+  </div>
+  <pre><code>[
+  { "group": "Performance", "label": "Max Breakaway Torque", "value": "1,490", "unit": "Nm" },
+  { "group": "Performance", "label": "No-Load Speed", "value": "0–1,800", "unit": "RPM" },
+  { "group": "Performance", "label": "Impact Rate", "value": "0–2,400", "unit": "IPM" },
+  { "group": "Acoustic", "label": "Sound Pressure", "value": "94", "unit": "dBA" }
+]</code></pre>
+</div>
+
+<h2 id="pdf-downloads-setup">Setting Up PDF Documentation (<code>pdf-downloads</code>)</h2>
+<p>The <strong>PDF documentation</strong> block supports three native ways to attach manuals, torque charts, exploded parts diagrams, and safety datasheets (SDS):</p>
+
+<h3>Method 1 — Shopify Files (<code>specs.documents</code>)</h3>
+<ol>
+  <li>Upload your PDFs in Shopify Admin under <strong>Content → Files</strong>.</li>
+  <li>Click each uploaded file and set its <strong>Alt text</strong> to a clean human-readable title (for example <code>KP-18V Impact Wrench Operator Manual</code>). Caliber uses the file's Alt text as the display title and extracts the file extension badge automatically.</li>
+  <li>In <strong>Settings → Custom data → Products</strong>, create a metafield with namespace/key <code>specs.documents</code> and type <strong>File → List of files</strong> (single <code>file_reference</code> is also supported).</li>
+  <li>Attach the uploaded PDFs on each product page in Shopify Admin. Confirm <strong>Hosted files metafield</strong> in the <strong>PDF documentation</strong> block is set to <code>specs.documents</code>.</li>
+</ol>
+
+<h3>Method 2 — External CDN / Manufacturer PDF Links via CSV (<code>specs.external_documents</code>)</h3>
+<p>Because Shopify's native CSV importer cannot assign <code>file_reference</code> URLs directly, you can import a <strong>JSON</strong> metafield (<code>specs.external_documents</code>) via product CSV containing manufacturer CDN links (must start with <code>https://</code> or <code>/</code>):</p>
+
+<div class="code-block">
+  <div class="code-block__header">
+    <span>Example JSON · specs.external_documents</span>
+    <button type="button" class="code-block__copy" data-copy-btn>Copy</button>
+  </div>
+  <pre><code>[
+  {
+    "title": "Exploded Parts Diagram &amp; Torque Spec",
+    "type": "Diagram",
+    "url": "https://cdn.example.com/manuals/iw1490-diagram.pdf",
+    "lang": "EN"
+  },
+  {
+    "title": "Material Safety Data Sheet (SDS)",
+    "type": "SDS",
+    "url": "https://cdn.example.com/sds/geomet-coating.pdf",
+    "lang": "EN / ES"
+  }
+]</code></pre>
+</div>
+
+<h3>Method 3 — Direct Dynamic Source Link</h3>
+<p>For single-datasheet products, bind <strong>Dynamic source document title</strong> and <strong>Dynamic source document URL</strong> directly to URL/text metafields inside the <strong>PDF documentation</strong> block settings.</p>
+      <nav class="doc-pager" aria-label="Guide pagination">
+        <a class="pager-link" href="../catalog-search-filters/">
+          <span class="pager-link__dir">Previous</span>
+          <span class="pager-link__title">Large Catalogs, Filters & Search</span>
+        </a>
+        <a class="pager-link pager-link--next" href="../product-comparator/">
+          <span class="pager-link__dir">Next</span>
+          <span class="pager-link__title">Side-by-Side Comparator</span>
+        </a>
+      </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page">
+      <p class="docs-toc__title">On this page</p>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="#hybrid-specs-overview">How the Technical Specifications Block Works</a></li>
+        <li><a class="toc-link" href="#source-a-mapping">Source A: Discrete Metafields & Native Tokens</a></li>
+        <li><a class="toc-link" href="#source-b-json">Source B: JSON Specification Rows (specs.rows)</a></li>
+        <li><a class="toc-link" href="#pdf-downloads-setup">Setting Up PDF Documentation (pdf-downloads)</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Syphus</div>
+      <div class="site-footer__links">
+        <a href="../">Overview</a>
+        <a href="../specs-and-pdfs/">Specs &amp; PDFs</a>
+        <a href="../updating-and-troubleshooting/">Troubleshooting</a>
+        <a href="../changelog/">Changelog</a>
+        <a href="../support/">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="docs-search-dialog" class="search-dialog" aria-labelledby="docs-search-label">
+    <div class="search-dialog__header">
+      <label id="docs-search-label" class="visually-hidden" for="docs-search-input">Search Caliber documentation</label>
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+        <circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M12.25 12.25L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+      </svg>
+      <input
+        id="docs-search-input"
+        class="search-dialog__input"
+        type="search"
+        placeholder="Search sections, metafields, Bulk SKU, aspect ratio..."
+        autocomplete="off"
+      >
+      <button type="button" class="search-dialog__close" data-search-close>Esc</button>
+    </div>
+    <div id="docs-search-results" class="search-dialog__results" role="listbox" aria-label="Search results"></div>
+  </dialog>
+</body>
+</html>

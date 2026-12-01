@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Updating Your Theme & Troubleshooting FAQ — Caliber Docs</title>
+  <meta name="description" content="How Shopify theme updates preserve settings, backup best practices, and solutions for common catalog, swatch, metafield, and SKU issues.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/docs.css">
+  <script src="../assets/docs.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="site-header__left">
+        <button
+          type="button"
+          class="nav-toggle"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="docs-sidebar"
+          aria-label="Toggle documentation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/>
+          </svg>
+        </button>
+
+        <a class="brand-link" href="../">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>Caliber Docs</span>
+        </a>
+        <span class="version-pill">v1.0.0</span>
+      </div>
+
+      <div class="site-header__actions">
+        <button type="button" class="search-trigger" data-search-open aria-label="Search documentation">
+          <span style="display:inline-flex;align-items:center;gap:0.45rem;">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+            </svg>
+            <span class="search-trigger__label">Search docs...</span>
+          </span>
+          <span class="kbd">Ctrl K</span>
+        </button>
+        <a class="header-support-link" href="../support/">Support</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
+
+  <div class="docs-shell">
+    <aside id="docs-sidebar" class="docs-sidebar" data-sidebar data-open="false" aria-label="Documentation navigation">
+      <div class="sidebar-group">
+        <p class="sidebar-group__title">Getting Started</p>
+        <ul class="sidebar-nav">
+          <li><a class="sidebar-link" href="../index.html">Overview & Quick Start</a></li>
+          <li><a class="sidebar-link" href="../media-guide/">Image Sizes & Media Guide</a></li>
+          <li><a class="sidebar-link" href="../design-system/">Color Schemes & Typography</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-group">
+        <p class="sidebar-group__title">Catalog & B2B Features</p>
+        <ul class="sidebar-nav">
+          <li><a class="sidebar-link" href="../catalog-search-filters/">Large Catalogs, Filters & Search</a></li>
+          <li><a class="sidebar-link" href="../specs-and-pdfs/">Technical Specs & PDFs</a></li>
+          <li><a class="sidebar-link" href="../product-comparator/">Side-by-Side Comparator</a></li>
+          <li><a class="sidebar-link" href="../quick-order/">Quick Order & Bulk SKU Paste</a></li>
+          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising & i18n</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-group">
+        <p class="sidebar-group__title">Maintenance & Support</p>
+        <ul class="sidebar-nav">
+          <li><a class="sidebar-link" href="../updating-and-troubleshooting/" aria-current="page">Updating & Troubleshooting</a></li>
+          <li><a class="sidebar-link" href="../changelog/">Changelog</a></li>
+          <li><a class="sidebar-link" href="../support/">Support & Contact</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main id="main-content" class="docs-main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../">Caliber Docs</a>
+        <span aria-hidden="true">/</span>
+        <span>Updating Your Theme &amp; Troubleshooting</span>
+      </nav>
+      <span class="doc-eyebrow">09 · Updates & FAQ</span>
+      <h1>Updating Your Theme &amp; Troubleshooting</h1>
+      <p class="doc-lead">Keep your store up to date safely and resolve common Shopify catalog, metafield, and filter questions in minutes.</p>
+      <h2 id="updating-theme">How Updating Works on the Shopify Theme Store</h2>
+<p>When a new version of Caliber is released on the Shopify Theme Store, Shopify notifies you under <strong>Online Store → Themes</strong> and installs the update as an unpublished copy.</p>
+<ul>
+  <li><strong>Preserved automatically:</strong> Your <strong>Theme settings</strong> (colors, fonts, geometry), section order, block configurations, text inputs, template JSON customizations, and any CSS added via Shopify's native <strong>Custom CSS</strong> fields migrate automatically into the updated theme copy.</li>
+  <li><strong>Not migrated automatically:</strong> Direct manual edits made inside Liquid, CSS, or JavaScript files via <em>Edit code</em> must be re-applied manually. That is why we strongly recommend using <strong>Custom CSS</strong> and <strong>Custom Liquid</strong> sections/blocks whenever possible.</li>
+</ul>
+
+<h3>4-Step Safe Update Checklist</h3>
+<ol>
+  <li>In <strong>Online Store → Themes</strong>, click <strong>⋯ → Duplicate</strong> on your live theme to keep a dated backup.</li>
+  <li>Click <strong>Add updated version</strong> on the Caliber update banner.</li>
+  <li>Preview the unpublished updated copy on a collection, product page (checking specs, PDFs, and comparator), and <code>/pages/quick-order</code>.</li>
+  <li>Click <strong>Publish</strong> when verified.</li>
+</ol>
+
+<h2 id="troubleshooting-faq">Troubleshooting &amp; Frequently Asked Questions</h2>
+<div class="faq-list">
+  <details class="faq-item" open>
+    <summary>My Technical specifications or PDF documentation block is visible in the Theme Editor, but missing on the live store.</summary>
+    <div class="faq-item__body">
+      <p>This is intentional. On the live storefront, Caliber collapses empty specification tables and PDF lists to <code>0px</code> so customers never see blank sections. Check that: (1) the product has values in the mapped metafields (for example <code>custom.mpn</code> or <code>specs.documents</code>), and (2) the exact <code>namespace.key</code> spelling in your block settings matches <strong>Settings → Custom data → Products</strong>.</p>
+    </div>
+  </details>
+
+  <details class="faq-item">
+    <summary>Metafield columns were skipped when I imported my product CSV.</summary>
+    <div class="faq-item__body">
+      <p>Shopify's CSV importer ignores metafield columns unless the metafield definitions already exist in <strong>Settings → Custom data → Products</strong> before import. Create all definitions first, confirm exact <code>namespace.key</code> names, and re-import with <em>Overwrite products with matching handles</em> checked.</p>
+    </div>
+  </details>
+
+  <details class="faq-item">
+    <summary>Color swatches are not appearing on product cards or collection filters.</summary>
+    <div class="faq-item__body">
+      <p>Verify three things: (1) <strong>Show color swatches</strong> is checked in <strong>Theme settings → Product cards</strong> (and <strong>Show native color and image swatches</strong> in the <strong>Variant picker</strong> block); (2) your product options or category metafields use Shopify's native swatch data (color hex or swatch image); and (3) inside <strong>Shopify Search &amp; Discovery → Filters</strong>, the filter's display presentation is set to <strong>Swatch</strong>.</p>
+    </div>
+  </details>
+
+  <details class="faq-item">
+    <summary>Collection filters disappeared on a collection with over 5,000 products.</summary>
+    <div class="faq-item__body">
+      <p>Shopify enforces a platform-wide limit of <strong>5,000 products</strong> per collection for Storefront Filtering. Split oversized <em>All products</em> collections into focused category collections under 5,000 items and link them together with Caliber's <strong>Subcollection links</strong> block.</p>
+    </div>
+  </details>
+
+  <details class="faq-item">
+    <summary>Supplier product descriptions contain wide HTML tables that break mobile screens.</summary>
+    <div class="faq-item__body">
+      <p>Caliber wraps <code>product.description</code> inside an isolated <code>.rte--isolated</code> container that constrains table widths and enables smooth horizontal scrolling on 375px viewports. For new products, we still recommend moving key specs into the <strong>Technical specifications</strong> block so they stay clean and filterable.</p>
+    </div>
+  </details>
+
+  <details class="faq-item">
+    <summary>Bulk SKU paste shows "SKU not found" for a product I know exists.</summary>
+    <div class="faq-item__body">
+      <p>Make sure the product is published to the <strong>Online Store</strong> sales channel and wait a few minutes for Shopify's predictive search index to finish updating newly imported SKUs. Bulk SKU paste requires an exact match against <code>variant.sku</code> or <code>variant.barcode</code>.</p>
+    </div>
+  </details>
+
+  <details class="faq-item">
+    <summary>How should I handle Year / Make / Model or tool compatibility in v1.0?</summary>
+    <div class="faq-item__body">
+      <p>In Caliber v1.0.0, publish vehicle or machine compatibility using collection taxonomy, Search &amp; Discovery filters, or rows inside the <strong>Technical specifications</strong> block (for example <code>custom.oem_numbers</code> and <code>custom.position</code>). A dedicated persistent garage/compatibility finder widget is planned for a future release.</p>
+    </div>
+  </details>
+</div>
+      <nav class="doc-pager" aria-label="Guide pagination">
+        <a class="pager-link" href="../product-merchandising-i18n/">
+          <span class="pager-link__dir">Previous</span>
+          <span class="pager-link__title">Product Page, Merchandising & i18n</span>
+        </a>
+        <a class="pager-link pager-link--next" href="../changelog/">
+          <span class="pager-link__dir">Next</span>
+          <span class="pager-link__title">Changelog</span>
+        </a>
+      </nav>
+    </main>
+
+    <aside class="docs-toc" aria-label="On this page">
+      <p class="docs-toc__title">On this page</p>
+      <ul class="toc-list">
+        <li><a class="toc-link" href="#updating-theme">How Updating Works on the Shopify Theme Store</a></li>
+        <li><a class="toc-link" href="#troubleshooting-faq">Troubleshooting & Frequently Asked Questions</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Syphus</div>
+      <div class="site-footer__links">
+        <a href="../">Overview</a>
+        <a href="../specs-and-pdfs/">Specs &amp; PDFs</a>
+        <a href="../updating-and-troubleshooting/">Troubleshooting</a>
+        <a href="../changelog/">Changelog</a>
+        <a href="../support/">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="docs-search-dialog" class="search-dialog" aria-labelledby="docs-search-label">
+    <div class="search-dialog__header">
+      <label id="docs-search-label" class="visually-hidden" for="docs-search-input">Search Caliber documentation</label>
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+        <circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M12.25 12.25L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+      </svg>
+      <input
+        id="docs-search-input"
+        class="search-dialog__input"
+        type="search"
+        placeholder="Search sections, metafields, Bulk SKU, aspect ratio..."
+        autocomplete="off"
+      >
+      <button type="button" class="search-dialog__close" data-search-close>Esc</button>
+    </div>
+    <div id="docs-search-results" class="search-dialog__results" role="listbox" aria-label="Search results"></div>
+  </dialog>
+</body>
+</html>
