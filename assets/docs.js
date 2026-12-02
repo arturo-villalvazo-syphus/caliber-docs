@@ -54,7 +54,7 @@
     })
     .filter(Boolean);
 
-  if (tocLinks.length > 0 && headings.length > 0 && 'IntersectionObserver' in window) {
+  if (tocLinks.length > 0 && headings.length > 0) {
     var activeId = headings[0].id;
 
     function updateTocActive(id) {
@@ -66,39 +66,91 @@
 
     updateTocActive(activeId);
 
-    var observer = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            activeId = entry.target.id;
-            updateTocActive(activeId);
-          }
-        });
-      },
-      { rootMargin: '-80px 0px -70% 0px', threshold: 0 }
-    );
+    if ('IntersectionObserver' in window) {
+      var observer = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              activeId = entry.target.id;
+              updateTocActive(activeId);
+            }
+          });
+        },
+        { rootMargin: '-84px 0px -68% 0px', threshold: 0 }
+      );
 
-    headings.forEach(function (heading) {
-      observer.observe(heading);
-    });
+      headings.forEach(function (heading) {
+        observer.observe(heading);
+      });
+    }
+
+    window.addEventListener(
+      'scroll',
+      function () {
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24) {
+          updateTocActive(headings[headings.length - 1].id);
+        } else if (window.scrollY < 40) {
+          updateTocActive(headings[0].id);
+        }
+      },
+      { passive: true }
+    );
   }
 
   /* 3. One-Click Copy Buttons on Code Blocks */
+  function fallbackCopy(text) {
+    var textarea = document.createElement('textarea');
+    textarea.value = text;
+    textarea.setAttribute('readonly', '');
+    textarea.style.position = 'fixed';
+    textarea.style.opacity = '0';
+    document.body.appendChild(textarea);
+    textarea.select();
+    try {
+      document.execCommand('copy');
+    } catch (err) {
+      // Ignore if clipboard fallback is blocked
+    }
+    document.body.removeChild(textarea);
+  }
+
   document.querySelectorAll('[data-copy-btn]').forEach(function (btn) {
+    var timerId = null;
+
     btn.addEventListener('click', function () {
       var block = btn.closest('.code-block');
       var codeEl = block ? block.querySelector('pre code') : null;
       if (!codeEl) return;
 
       var text = codeEl.textContent || '';
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function () {
-          var original = btn.textContent;
+      var labelEl = btn.querySelector('[data-copy-label]');
+
+      function markCopied() {
+        if (timerId) clearTimeout(timerId);
+        btn.setAttribute('data-copied', 'true');
+        if (labelEl) {
+          labelEl.textContent = 'Copied';
+        } else {
           btn.textContent = 'Copied';
-          setTimeout(function () {
-            btn.textContent = original;
-          }, 1600);
+        }
+        timerId = setTimeout(function () {
+          btn.removeAttribute('data-copied');
+          if (labelEl) {
+            labelEl.textContent = 'Copy';
+          } else {
+            btn.textContent = 'Copy';
+          }
+        }, 1600);
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(markCopied, function () {
+          fallbackCopy(text);
+          markCopied();
         });
+      } else {
+        fallbackCopy(text);
+        markCopied();
       }
     });
   });
@@ -298,63 +350,9 @@
     } else if (!isInput && event.key === '/') {
       event.preventDefault();
       openSearch();
+    } else if (event.key === 'Escape' && searchDialog && (searchDialog.open || searchDialog.hasAttribute('open'))) {
+      event.preventDefault();
+      closeSearch();
     }
   });
-
-  /* 5. Support Form Validation & Dynamic Subject (§21) */
-  var supportForm = document.getElementById('caliber-support-form');
-  if (supportForm) {
-    var storeUrlInput = document.getElementById('support-store-url');
-    var categoryInput = document.getElementById('support-category');
-    var subjectHidden = document.getElementById('support-subject-hidden');
-    var statusBox = document.getElementById('support-form-status');
-
-    function syncSupportSubject() {
-      if (!subjectHidden) return;
-      var categoryText =
-        categoryInput && categoryInput.options[categoryInput.selectedIndex]
-          ? categoryInput.options[categoryInput.selectedIndex].text
-          : 'General inquiry';
-      var storeVal = storeUrlInput && storeUrlInput.value ? storeUrlInput.value.trim() : 'store';
-      subjectHidden.value = '[Caliber v1.0.0 Support] ' + categoryText + ' — ' + storeVal;
-    }
-
-    if (categoryInput) categoryInput.addEventListener('change', syncSupportSubject);
-    if (storeUrlInput) storeUrlInput.addEventListener('input', syncSupportSubject);
-    syncSupportSubject();
-
-    supportForm.addEventListener('submit', function (event) {
-      syncSupportSubject();
-
-      var storeVal = storeUrlInput ? storeUrlInput.value.trim().toLowerCase() : '';
-      var isValidStore =
-        storeVal.indexOf('.myshopify.com') !== -1 ||
-        /^https?:\/\/[a-z0-9.-]+\.[a-z]{2,}/i.test(storeVal);
-
-      if (!isValidStore) {
-        event.preventDefault();
-        if (statusBox) {
-          statusBox.hidden = false;
-          statusBox.className = 'form-status form-status--error';
-          statusBox.textContent =
-            'Please enter a valid Shopify store URL (for example, your-store.myshopify.com) so we can verify your theme setup.';
-        }
-        if (storeUrlInput) storeUrlInput.focus();
-        return;
-      }
-
-      var actionAttr = supportForm.getAttribute('action') || '';
-      if (actionAttr.indexOf('YOUR_FORMSPREE_ID') !== -1) {
-        event.preventDefault();
-        if (statusBox) {
-          statusBox.hidden = false;
-          statusBox.className = 'form-status form-status--info';
-          statusBox.innerHTML =
-            '<strong>Validation passed (preview mode):</strong> Subject generated as <code>' +
-            escapeHtml(subjectHidden ? subjectHidden.value : '') +
-            '</code>. Connect your free Formspree or Tally endpoint in <code>docs-site/support/index.html</code> (see <code>docs-site/DEPLOY.md</code>) before publishing.';
-        }
-      }
-    });
-  }
 })();

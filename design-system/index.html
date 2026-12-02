@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Design System: Color Schemes, Typography & Custom CSS — Caliber Docs</title>
+  <title>Design System: Color Schemes, Typography &amp; Custom CSS — Caliber Docs</title>
   <meta name="description" content="How to configure Caliber color schemes, font_picker pairings, layout geometry, and Shopify native Custom CSS safely.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="stylesheet" href="../assets/docs.css">
   <script src="../assets/docs.js" defer></script>
@@ -23,26 +26,34 @@
           aria-controls="docs-sidebar"
           aria-label="Toggle documentation menu"
         >
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5H15.5M2.5 9H15.5M2.5 13.5H15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
           </svg>
         </button>
 
         <a class="brand-link" href="../">
-          <span class="brand-mark" aria-hidden="true">C</span>
-          <span>Caliber Docs</span>
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <rect width="22" height="22" rx="2" fill="#141413"/>
+              <path d="M13 6.5H8.75C7.231 6.5 6 7.731 6 9.25V12.75C6 14.269 7.231 15.5 8.75 15.5H13" stroke="#F7F6F2" stroke-width="1.65" stroke-linecap="square"/>
+              <rect x="14" y="13.5" width="2.5" height="2.5" fill="#B8291D"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">Caliber</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-sub">Docs</span>
         </a>
         <span class="version-pill">v1.0.0</span>
       </div>
 
       <div class="site-header__actions">
         <button type="button" class="search-trigger" data-search-open aria-label="Search documentation">
-          <span style="display:inline-flex;align-items:center;gap:0.45rem;">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <span class="search-trigger__inner">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
               <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
             </svg>
-            <span class="search-trigger__label">Search docs...</span>
+            <span class="search-trigger__label">Search documentation...</span>
           </span>
           <span class="kbd">Ctrl K</span>
         </button>
@@ -58,27 +69,27 @@
       <div class="sidebar-group">
         <p class="sidebar-group__title">Getting Started</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../index.html">Overview & Quick Start</a></li>
-          <li><a class="sidebar-link" href="../media-guide/">Image Sizes & Media Guide</a></li>
-          <li><a class="sidebar-link" href="../design-system/" aria-current="page">Color Schemes & Typography</a></li>
+          <li><a class="sidebar-link" href="../index.html">Overview &amp; Quick Start</a></li>
+          <li><a class="sidebar-link" href="../media-guide/">Image Sizes &amp; Media Guide</a></li>
+          <li><a class="sidebar-link" href="../design-system/" aria-current="page">Color Schemes &amp; Typography</a></li>
         </ul>
       </div>
       <div class="sidebar-group">
-        <p class="sidebar-group__title">Catalog & B2B Features</p>
+        <p class="sidebar-group__title">Catalog &amp; B2B Features</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../catalog-search-filters/">Large Catalogs, Filters & Search</a></li>
-          <li><a class="sidebar-link" href="../specs-and-pdfs/">Technical Specs & PDFs</a></li>
+          <li><a class="sidebar-link" href="../catalog-search-filters/">Large Catalogs, Filters &amp; Search</a></li>
+          <li><a class="sidebar-link" href="../specs-and-pdfs/">Technical Specs &amp; PDFs</a></li>
           <li><a class="sidebar-link" href="../product-comparator/">Side-by-Side Comparator</a></li>
-          <li><a class="sidebar-link" href="../quick-order/">Quick Order & Bulk SKU Paste</a></li>
-          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising & i18n</a></li>
+          <li><a class="sidebar-link" href="../quick-order/">Quick Order &amp; Bulk SKU Paste</a></li>
+          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising &amp; i18n</a></li>
         </ul>
       </div>
       <div class="sidebar-group">
-        <p class="sidebar-group__title">Maintenance & Support</p>
+        <p class="sidebar-group__title">Maintenance &amp; Support</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../updating-and-troubleshooting/">Updating & Troubleshooting</a></li>
+          <li><a class="sidebar-link" href="../updating-and-troubleshooting/">Updating &amp; Troubleshooting</a></li>
           <li><a class="sidebar-link" href="../changelog/">Changelog</a></li>
-          <li><a class="sidebar-link" href="../support/">Support & Contact</a></li>
+          <li><a class="sidebar-link" href="../support/">Support &amp; Contact</a></li>
         </ul>
       </div>
     </aside>
@@ -92,147 +103,240 @@
       <span class="doc-eyebrow">03 · Design System</span>
       <h1>Design System: Color Schemes &amp; Typography</h1>
       <p class="doc-lead">Customize colors, fonts, spacing, and corner geometry globally from Theme settings without modifying theme code.</p>
+
       <h2 id="color-schemes">Editing Color Schemes (<code>color_scheme_group</code>)</h2>
-<p>Caliber ships with <strong>6 pre-calibrated color schemes</strong> (<code>scheme-1</code> through <code>scheme-6</code>) under <strong>Theme settings → Colors</strong>. Each scheme can be assigned independently to any section, the header, footer, or cart drawer.</p>
+      <p>Caliber ships with <strong>6 pre-calibrated color schemes</strong> (<code>scheme-1</code> through <code>scheme-6</code>) under <strong>Theme settings → Colors</strong>. Each scheme can be assigned independently to any section, the header, footer, or cart drawer.</p>
 
-<div class="table-wrap">
-  <table>
-    <thead>
-      <tr>
-        <th>Setting Label</th>
-        <th>Role in Storefront</th>
-        <th>Contrast Requirement</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>Background</strong> &amp; <strong>Background gradient</strong></td>
-        <td>Section canvas fill</td>
-        <td>Base surface</td>
-      </tr>
-      <tr>
-        <td><strong>Surface</strong></td>
-        <td>Elevated panels, cards, table headers, and callout boxes</td>
-        <td>Subtle separation from background</td>
-      </tr>
-      <tr>
-        <td><strong>Product media background</strong></td>
-        <td>Dedicated pedestal fill behind product and collection images</td>
-        <td>Neutral studio surface</td>
-      </tr>
-      <tr>
-        <td><strong>Text</strong> &amp; <strong>Muted text</strong></td>
-        <td>Headings, body copy, labels, and secondary metadata</td>
-        <td>≥ 4.5:1 against Background &amp; Surface</td>
-      </tr>
-      <tr>
-        <td><strong>Borders and dividers</strong></td>
-        <td>Technical hairlines, table rules, and input outlines</td>
-        <td>≥ 3:1 for interactive inputs</td>
-      </tr>
-      <tr>
-        <td><strong>Primary button background</strong> / <strong>label</strong></td>
-        <td>Main CTAs (Add to bag, Checkout, Submit)</td>
-        <td>≥ 4.5:1 label-to-fill</td>
-      </tr>
-      <tr>
-        <td><strong>Secondary button label</strong></td>
-        <td>Outlined secondary actions (Quick add, Compare, Store info)</td>
-        <td>≥ 4.5:1 against Background</td>
-      </tr>
-      <tr>
-        <td><strong>Accent and focus ring</strong> / <strong>Accent label</strong></td>
-        <td>Keyboard <code>:focus-visible</code> outlines, active links, and badges</td>
-        <td>≥ 3:1 focus ring visibility</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Setting Label</th>
+              <th>Role in Storefront</th>
+              <th>Contrast Requirement</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Background</strong> &amp; <strong>Background gradient</strong></td>
+              <td>Section canvas fill</td>
+              <td>Base surface</td>
+            </tr>
+            <tr>
+              <td><strong>Surface</strong></td>
+              <td>Elevated panels, cards, table headers, and callout boxes</td>
+              <td>Subtle separation from background</td>
+            </tr>
+            <tr>
+              <td><strong>Product media background</strong></td>
+              <td>Dedicated pedestal fill behind product and collection images</td>
+              <td>Neutral studio surface</td>
+            </tr>
+            <tr>
+              <td><strong>Text</strong> &amp; <strong>Muted text</strong></td>
+              <td>Headings, body copy, labels, and secondary metadata</td>
+              <td>≥ 4.5:1 against Background &amp; Surface</td>
+            </tr>
+            <tr>
+              <td><strong>Borders and dividers</strong></td>
+              <td>Technical hairlines, table rules, and input outlines</td>
+              <td>≥ 3:1 for interactive inputs</td>
+            </tr>
+            <tr>
+              <td><strong>Primary button background</strong> / <strong>label</strong></td>
+              <td>Main CTAs (Add to bag, Checkout, Submit)</td>
+              <td>≥ 4.5:1 label-to-fill</td>
+            </tr>
+            <tr>
+              <td><strong>Secondary button label</strong></td>
+              <td>Outlined secondary actions (Quick add, Compare, Store info)</td>
+              <td>≥ 4.5:1 against Background</td>
+            </tr>
+            <tr>
+              <td><strong>Accent and focus ring</strong> / <strong>Accent label</strong></td>
+              <td>Keyboard <code>:focus-visible</code> outlines, active links, and badges</td>
+              <td>≥ 3:1 focus ring visibility</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-<h3>Default Preset Palettes</h3>
-<div class="table-wrap">
-  <table>
-    <thead>
-      <tr>
-        <th>Scheme</th>
-        <th>Caliber (Hardware)</th>
-        <th>Piston (Auto)</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>Scheme 1</strong> (Primary Light)</td>
-        <td><span class="swatch-row"><span class="swatch-chip" style="background:#FFFFFF"></span><code>#FFFFFF</code> · <span class="swatch-chip" style="background:#141413"></span><code>#141413</code> · <span class="swatch-chip" style="background:#B8291D"></span><code>#B8291D</code></span></td>
-        <td><span class="swatch-row"><span class="swatch-chip" style="background:#FFFFFF"></span><code>#FFFFFF</code> · <span class="swatch-chip" style="background:#0D0F12"></span><code>#0D0F12</code> · <span class="swatch-chip" style="background:#A61919"></span><code>#A61919</code></span></td>
-      </tr>
-      <tr>
-        <td><strong>Scheme 2</strong> (Tonal Surface)</td>
-        <td><span class="swatch-row"><span class="swatch-chip" style="background:#F4F3EF"></span><code>#F4F3EF</code> · <span class="swatch-chip" style="background:#141413"></span><code>#141413</code> · <span class="swatch-chip" style="background:#B8291D"></span><code>#B8291D</code></span></td>
-        <td><span class="swatch-row"><span class="swatch-chip" style="background:#F1F3F6"></span><code>#F1F3F6</code> · <span class="swatch-chip" style="background:#0D0F12"></span><code>#0D0F12</code> · <span class="swatch-chip" style="background:#A61919"></span><code>#A61919</code></span></td>
-      </tr>
-      <tr>
-        <td><strong>Scheme 3</strong> (Dark Monolith)</td>
-        <td><span class="swatch-row"><span class="swatch-chip" style="background:#141413"></span><code>#141413</code> · <span class="swatch-chip" style="background:#F7F6F2"></span><code>#F7F6F2</code> · <span class="swatch-chip" style="background:#E5483B"></span><code>#E5483B</code></span></td>
-        <td><span class="swatch-row"><span class="swatch-chip" style="background:#0D0F12"></span><code>#0D0F12</code> · <span class="swatch-chip" style="background:#F5F7FA"></span><code>#F5F7FA</code> · <span class="swatch-chip" style="background:#D4AF82"></span><code>#D4AF82</code></span></td>
-      </tr>
-      <tr>
-        <td><strong>Scheme 4</strong> (Dark Slate)</td>
-        <td><span class="swatch-row"><span class="swatch-chip" style="background:#1F1F1D"></span><code>#1F1F1D</code> · <span class="swatch-chip" style="background:#F5F4F0"></span><code>#F5F4F0</code> · <span class="swatch-chip" style="background:#E5A93B"></span><code>#E5A93B</code></span></td>
-        <td><span class="swatch-row"><span class="swatch-chip" style="background:#161A20"></span><code>#161A20</code> · <span class="swatch-chip" style="background:#C81E1E"></span><code>#C81E1E</code> · <span class="swatch-chip" style="background:#D4AF82"></span><code>#D4AF82</code></span></td>
-      </tr>
-      <tr>
-        <td><strong>Scheme 5</strong> (Signal Alert)</td>
-        <td><span class="swatch-row"><span class="swatch-chip" style="background:#9E2116"></span><code>#9E2116</code> · <span class="swatch-chip" style="background:#FFFFFF"></span><code>#FFFFFF</code></span></td>
-        <td><span class="swatch-row"><span class="swatch-chip" style="background:#8C1515"></span><code>#8C1515</code> · <span class="swatch-chip" style="background:#FFFFFF"></span><code>#FFFFFF</code></span></td>
-      </tr>
-      <tr>
-        <td><strong>Scheme 6</strong> (Shop / Anodized)</td>
-        <td><span class="swatch-row"><span class="swatch-chip" style="background:#EEF0EE"></span><code>#EEF0EE</code> · <span class="swatch-chip" style="background:#141A17"></span><code>#141A17</code> · <span class="swatch-chip" style="background:#1E4635"></span><code>#1E4635</code></span></td>
-        <td><span class="swatch-row"><span class="swatch-chip" style="background:#F3EFEA"></span><code>#F3EFEA</code> · <span class="swatch-chip" style="background:#171411"></span><code>#171411</code> · <span class="swatch-chip" style="background:#7A5630"></span><code>#7A5630</code></span></td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+      <h3>Default Preset Palettes</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Scheme</th>
+              <th>Caliber (Hardware)</th>
+              <th>Piston (Auto)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Scheme 1</strong><br><span style="font-size:0.75rem;color:var(--fg-muted);">Primary Light</span></td>
+              <td>
+                <div class="scheme-pair-bar" aria-hidden="true"><span style="background:#FFFFFF"></span><span style="background:#F4F3EF"></span><span style="background:#141413"></span><span style="background:#B8291D"></span></div>
+                <div class="swatch-row">
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#FFFFFF"></span><span class="swatch-chip__hex">#FFFFFF</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#141413"></span><span class="swatch-chip__hex">#141413</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#B8291D"></span><span class="swatch-chip__hex">#B8291D</span></span>
+                </div>
+              </td>
+              <td>
+                <div class="scheme-pair-bar" aria-hidden="true"><span style="background:#FFFFFF"></span><span style="background:#F1F3F6"></span><span style="background:#0D0F12"></span><span style="background:#A61919"></span></div>
+                <div class="swatch-row">
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#FFFFFF"></span><span class="swatch-chip__hex">#FFFFFF</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#0D0F12"></span><span class="swatch-chip__hex">#0D0F12</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#A61919"></span><span class="swatch-chip__hex">#A61919</span></span>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Scheme 2</strong><br><span style="font-size:0.75rem;color:var(--fg-muted);">Tonal Surface</span></td>
+              <td>
+                <div class="scheme-pair-bar" aria-hidden="true"><span style="background:#F4F3EF"></span><span style="background:#FFFFFF"></span><span style="background:#141413"></span><span style="background:#B8291D"></span></div>
+                <div class="swatch-row">
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#F4F3EF"></span><span class="swatch-chip__hex">#F4F3EF</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#141413"></span><span class="swatch-chip__hex">#141413</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#B8291D"></span><span class="swatch-chip__hex">#B8291D</span></span>
+                </div>
+              </td>
+              <td>
+                <div class="scheme-pair-bar" aria-hidden="true"><span style="background:#F1F3F6"></span><span style="background:#FFFFFF"></span><span style="background:#0D0F12"></span><span style="background:#A61919"></span></div>
+                <div class="swatch-row">
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#F1F3F6"></span><span class="swatch-chip__hex">#F1F3F6</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#0D0F12"></span><span class="swatch-chip__hex">#0D0F12</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#A61919"></span><span class="swatch-chip__hex">#A61919</span></span>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Scheme 3</strong><br><span style="font-size:0.75rem;color:var(--fg-muted);">Dark Monolith</span></td>
+              <td>
+                <div class="scheme-pair-bar" aria-hidden="true"><span style="background:#141413"></span><span style="background:#1E1E1C"></span><span style="background:#F7F6F2"></span><span style="background:#E5483B"></span></div>
+                <div class="swatch-row">
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#141413"></span><span class="swatch-chip__hex">#141413</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#F7F6F2"></span><span class="swatch-chip__hex">#F7F6F2</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#E5483B"></span><span class="swatch-chip__hex">#E5483B</span></span>
+                </div>
+              </td>
+              <td>
+                <div class="scheme-pair-bar" aria-hidden="true"><span style="background:#0D0F12"></span><span style="background:#16191E"></span><span style="background:#F5F7FA"></span><span style="background:#D4AF82"></span></div>
+                <div class="swatch-row">
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#0D0F12"></span><span class="swatch-chip__hex">#0D0F12</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#F5F7FA"></span><span class="swatch-chip__hex">#F5F7FA</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#D4AF82"></span><span class="swatch-chip__hex">#D4AF82</span></span>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Scheme 4</strong><br><span style="font-size:0.75rem;color:var(--fg-muted);">Dark Slate</span></td>
+              <td>
+                <div class="scheme-pair-bar" aria-hidden="true"><span style="background:#1F1F1D"></span><span style="background:#292926"></span><span style="background:#F5F4F0"></span><span style="background:#E5A93B"></span></div>
+                <div class="swatch-row">
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#1F1F1D"></span><span class="swatch-chip__hex">#1F1F1D</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#F5F4F0"></span><span class="swatch-chip__hex">#F5F4F0</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#E5A93B"></span><span class="swatch-chip__hex">#E5A93B</span></span>
+                </div>
+              </td>
+              <td>
+                <div class="scheme-pair-bar" aria-hidden="true"><span style="background:#161A20"></span><span style="background:#20262E"></span><span style="background:#C81E1E"></span><span style="background:#D4AF82"></span></div>
+                <div class="swatch-row">
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#161A20"></span><span class="swatch-chip__hex">#161A20</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#C81E1E"></span><span class="swatch-chip__hex">#C81E1E</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#D4AF82"></span><span class="swatch-chip__hex">#D4AF82</span></span>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Scheme 5</strong><br><span style="font-size:0.75rem;color:var(--fg-muted);">Signal Alert</span></td>
+              <td>
+                <div class="scheme-pair-bar" aria-hidden="true"><span style="background:#9E2116"></span><span style="background:#851B12"></span><span style="background:#FFFFFF"></span></div>
+                <div class="swatch-row">
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#9E2116"></span><span class="swatch-chip__hex">#9E2116</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#FFFFFF"></span><span class="swatch-chip__hex">#FFFFFF</span></span>
+                </div>
+              </td>
+              <td>
+                <div class="scheme-pair-bar" aria-hidden="true"><span style="background:#8C1515"></span><span style="background:#731010"></span><span style="background:#FFFFFF"></span></div>
+                <div class="swatch-row">
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#8C1515"></span><span class="swatch-chip__hex">#8C1515</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#FFFFFF"></span><span class="swatch-chip__hex">#FFFFFF</span></span>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Scheme 6</strong><br><span style="font-size:0.75rem;color:var(--fg-muted);">Shop / Anodized</span></td>
+              <td>
+                <div class="scheme-pair-bar" aria-hidden="true"><span style="background:#EEF0EE"></span><span style="background:#FFFFFF"></span><span style="background:#141A17"></span><span style="background:#1E4635"></span></div>
+                <div class="swatch-row">
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#EEF0EE"></span><span class="swatch-chip__hex">#EEF0EE</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#141A17"></span><span class="swatch-chip__hex">#141A17</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#1E4635"></span><span class="swatch-chip__hex">#1E4635</span></span>
+                </div>
+              </td>
+              <td>
+                <div class="scheme-pair-bar" aria-hidden="true"><span style="background:#F3EFEA"></span><span style="background:#FFFFFF"></span><span style="background:#171411"></span><span style="background:#7A5630"></span></div>
+                <div class="swatch-row">
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#F3EFEA"></span><span class="swatch-chip__hex">#F3EFEA</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#171411"></span><span class="swatch-chip__hex">#171411</span></span>
+                  <span class="swatch-chip"><span class="swatch-chip__color" style="background:#7A5630"></span><span class="swatch-chip__hex">#7A5630</span></span>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-<p>Caliber automatically detects dark backgrounds using Shopify's native brightness check and switches status banners (stock, pre-order, warnings) to high-contrast dark-mode surfaces.</p>
+      <p>Caliber automatically detects dark backgrounds using Shopify's native brightness check and switches status banners (stock, pre-order, warnings) to high-contrast dark-mode surfaces.</p>
 
-<h2 id="typography">Typography &amp; Tabular Numbers</h2>
-<p>Under <strong>Theme settings → Typography</strong>, all fonts use Shopify's official font picker library:</p>
-<ul>
-  <li><strong>Heading font</strong> &amp; <strong>Heading font size scale</strong> (<code>90%–115%</code>) + <strong>Heading letter spacing</strong> (<code>Tight</code>, <code>Balanced</code>, <code>Normal</code>).</li>
-  <li><strong>Body font</strong> &amp; <strong>Body font size scale</strong> (<code>95%–110%</code>).</li>
-  <li><strong>Bulk CSV input font:</strong> Loaded only for the spreadsheet paste textarea on Quick Order pages so storefront speed is never slowed down on regular pages.</li>
-  <li><strong>Tabular numbers:</strong> Prices, SKU codes, metric counters, and technical specification columns automatically apply <code>font-variant-numeric: tabular-nums</code> for vertical alignment.</li>
-</ul>
+      <h2 id="typography">Typography &amp; Tabular Numbers</h2>
+      <p>Under <strong>Theme settings → Typography</strong>, all fonts use Shopify's official font picker library:</p>
+      <ul>
+        <li><strong>Heading font</strong> &amp; <strong>Heading font size scale</strong> (<code>90%–115%</code>) + <strong>Heading letter spacing</strong> (<code>Tight</code>, <code>Balanced</code>, <code>Normal</code>).</li>
+        <li><strong>Body font</strong> &amp; <strong>Body font size scale</strong> (<code>95%–110%</code>).</li>
+        <li><strong>Bulk CSV input font:</strong> Loaded only for the spreadsheet paste textarea on Quick Order pages so storefront speed is never slowed down on regular pages.</li>
+        <li><strong>Tabular numbers:</strong> Prices, SKU codes, metric counters, and technical specification columns automatically apply <code>font-variant-numeric: tabular-nums</code> for vertical alignment.</li>
+      </ul>
 
-<h2 id="layout-geometry">Layout and Geometry</h2>
-<p>Open <strong>Theme settings → Layout and geometry</strong> to tune <strong>Page width</strong> (<code>Compact (1280px)</code>, <code>Standard (1440px)</code>, <code>Wide (1600px)</code>), <strong>Desktop side margin</strong> (<code>16–64px</code>), <strong>Desktop grid spacing</strong> (<code>16–36px</code>), individual corner radii (media containers, buttons, inputs, badges, drawers/modals), and <strong>Icon stroke style</strong> (<code>Sharp corners</code> or <code>Rounded corners</code>).</p>
+      <h2 id="layout-geometry">Layout and Geometry</h2>
+      <p>Open <strong>Theme settings → Layout and geometry</strong> to tune <strong>Page width</strong> (<code>Compact (1280px)</code>, <code>Standard (1440px)</code>, <code>Wide (1600px)</code>), <strong>Desktop side margin</strong> (<code>16–64px</code>), <strong>Desktop grid spacing</strong> (<code>16–36px</code>), individual corner radii (media containers, buttons, inputs, badges, drawers/modals), and <strong>Icon stroke style</strong> (<code>Sharp corners</code> or <code>Rounded corners</code>).</p>
 
-<h2 id="native-custom-css">Using Shopify's Native Custom CSS (Update-Safe)</h2>
-<p>Caliber intentionally omits a duplicate theme-level CSS field so you can rely on <strong>Shopify's built-in Custom CSS</strong>, which is preserved automatically across future theme updates:</p>
-<ul>
-  <li><strong>Global rules:</strong> In the Theme Editor, go to <strong>Theme settings → Custom CSS</strong>.</li>
-  <li><strong>Section-specific rules:</strong> Click any section in the left sidebar and scroll to <strong>Custom CSS</strong> at the bottom of its settings panel.</li>
-</ul>
+      <h2 id="native-custom-css">Using Shopify's Native Custom CSS (Update-Safe)</h2>
+      <p>Caliber intentionally omits a duplicate theme-level CSS field so you can rely on <strong>Shopify's built-in Custom CSS</strong>, which is preserved automatically across future theme updates:</p>
+      <ul>
+        <li><strong>Global rules:</strong> In the Theme Editor, go to <strong>Theme settings → Custom CSS</strong>.</li>
+        <li><strong>Section-specific rules:</strong> Click any section in the left sidebar and scroll to <strong>Custom CSS</strong> at the bottom of its settings panel.</li>
+      </ul>
 
-<div class="code-block">
-  <div class="code-block__header">
-    <span>Example · Section Custom CSS (Highlight SKU in accent color)</span>
-    <button type="button" class="code-block__copy" data-copy-btn>Copy</button>
-  </div>
-  <pre><code>.product-card__sku {
+      <div class="code-block">
+        <div class="code-block__header">
+          <span>Example · Section Custom CSS (Highlight SKU in accent color)</span>
+          <button type="button" class="code-block__copy" data-copy-btn>
+            <svg class="icon-copy" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <rect x="5.5" y="5.5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10.5 5.5V3.5C10.5 2.948 10.052 2.5 9.5 2.5H3.5C2.948 2.5 2.5 2.948 2.5 3.5V9.5C2.5 10.052 2.948 10.5 3.5 10.5H5.5" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            <svg class="icon-check" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3.5 8.25L6.5 11.25L12.5 5.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+            </svg>
+            <span data-copy-label>Copy</span>
+          </button>
+        </div>
+        <pre><code>.product-card__sku {
   color: var(--color-accent);
   font-weight: 600;
 }</code></pre>
-</div>
+      </div>
+
       <nav class="doc-pager" aria-label="Guide pagination">
         <a class="pager-link" href="../media-guide/">
           <span class="pager-link__dir">Previous</span>
-          <span class="pager-link__title">Image Sizes & Media Guide</span>
+          <span class="pager-link__title">Image Sizes &amp; Media Guide</span>
         </a>
         <a class="pager-link pager-link--next" href="../catalog-search-filters/">
           <span class="pager-link__dir">Next</span>
-          <span class="pager-link__title">Large Catalogs, Filters & Search</span>
+          <span class="pager-link__title">Large Catalogs, Filters &amp; Search</span>
         </a>
       </nav>
     </main>
@@ -241,7 +345,7 @@
       <p class="docs-toc__title">On this page</p>
       <ul class="toc-list">
         <li><a class="toc-link" href="#color-schemes">Editing Color Schemes (color_scheme_group)</a></li>
-        <li><a class="toc-link" href="#typography">Typography & Tabular Numbers</a></li>
+        <li><a class="toc-link" href="#typography">Typography &amp; Tabular Numbers</a></li>
         <li><a class="toc-link" href="#layout-geometry">Layout and Geometry</a></li>
         <li><a class="toc-link" href="#native-custom-css">Using Shopify's Native Custom CSS (Update-Safe)</a></li>
       </ul>
@@ -250,7 +354,7 @@
 
   <footer class="site-footer">
     <div class="site-footer__inner">
-      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Syphus</div>
+      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Arturo Villalvazo</div>
       <div class="site-footer__links">
         <a href="../">Overview</a>
         <a href="../specs-and-pdfs/">Specs &amp; PDFs</a>
@@ -264,9 +368,9 @@
   <dialog id="docs-search-dialog" class="search-dialog" aria-labelledby="docs-search-label">
     <div class="search-dialog__header">
       <label id="docs-search-label" class="visually-hidden" for="docs-search-input">Search Caliber documentation</label>
-      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-        <circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M12.25 12.25L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+      <svg class="search-dialog__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
       </svg>
       <input
         id="docs-search-input"
@@ -278,6 +382,14 @@
       <button type="button" class="search-dialog__close" data-search-close>Esc</button>
     </div>
     <div id="docs-search-results" class="search-dialog__results" role="listbox" aria-label="Search results"></div>
+    <div class="search-dialog__footer">
+      <div class="search-dialog__hints">
+        <span>↑↓ Navigate</span>
+        <span>↵ Open</span>
+        <span>Esc Close</span>
+      </div>
+      <span>Caliber v1.0.0</span>
+    </div>
   </dialog>
 </body>
 </html>

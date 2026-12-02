@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quick Order List & Bulk SKU Paste — Caliber Docs</title>
+  <title>Quick Order List &amp; Bulk SKU Paste — Caliber Docs</title>
   <meta name="description" content="Configure page.quick-order, Quick order list mode, Bulk SKU paste CSV/Excel format, and native Shopify B2B quantity rules and price breaks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="stylesheet" href="../assets/docs.css">
   <script src="../assets/docs.js" defer></script>
@@ -23,26 +26,34 @@
           aria-controls="docs-sidebar"
           aria-label="Toggle documentation menu"
         >
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5H15.5M2.5 9H15.5M2.5 13.5H15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
           </svg>
         </button>
 
         <a class="brand-link" href="../">
-          <span class="brand-mark" aria-hidden="true">C</span>
-          <span>Caliber Docs</span>
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <rect width="22" height="22" rx="2" fill="#141413"/>
+              <path d="M13 6.5H8.75C7.231 6.5 6 7.731 6 9.25V12.75C6 14.269 7.231 15.5 8.75 15.5H13" stroke="#F7F6F2" stroke-width="1.65" stroke-linecap="square"/>
+              <rect x="14" y="13.5" width="2.5" height="2.5" fill="#B8291D"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">Caliber</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-sub">Docs</span>
         </a>
         <span class="version-pill">v1.0.0</span>
       </div>
 
       <div class="site-header__actions">
         <button type="button" class="search-trigger" data-search-open aria-label="Search documentation">
-          <span style="display:inline-flex;align-items:center;gap:0.45rem;">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <span class="search-trigger__inner">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
               <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
             </svg>
-            <span class="search-trigger__label">Search docs...</span>
+            <span class="search-trigger__label">Search documentation...</span>
           </span>
           <span class="kbd">Ctrl K</span>
         </button>
@@ -58,27 +69,27 @@
       <div class="sidebar-group">
         <p class="sidebar-group__title">Getting Started</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../index.html">Overview & Quick Start</a></li>
-          <li><a class="sidebar-link" href="../media-guide/">Image Sizes & Media Guide</a></li>
-          <li><a class="sidebar-link" href="../design-system/">Color Schemes & Typography</a></li>
+          <li><a class="sidebar-link" href="../index.html">Overview &amp; Quick Start</a></li>
+          <li><a class="sidebar-link" href="../media-guide/">Image Sizes &amp; Media Guide</a></li>
+          <li><a class="sidebar-link" href="../design-system/">Color Schemes &amp; Typography</a></li>
         </ul>
       </div>
       <div class="sidebar-group">
-        <p class="sidebar-group__title">Catalog & B2B Features</p>
+        <p class="sidebar-group__title">Catalog &amp; B2B Features</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../catalog-search-filters/">Large Catalogs, Filters & Search</a></li>
-          <li><a class="sidebar-link" href="../specs-and-pdfs/">Technical Specs & PDFs</a></li>
+          <li><a class="sidebar-link" href="../catalog-search-filters/">Large Catalogs, Filters &amp; Search</a></li>
+          <li><a class="sidebar-link" href="../specs-and-pdfs/">Technical Specs &amp; PDFs</a></li>
           <li><a class="sidebar-link" href="../product-comparator/">Side-by-Side Comparator</a></li>
-          <li><a class="sidebar-link" href="../quick-order/" aria-current="page">Quick Order & Bulk SKU Paste</a></li>
-          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising & i18n</a></li>
+          <li><a class="sidebar-link" href="../quick-order/" aria-current="page">Quick Order &amp; Bulk SKU Paste</a></li>
+          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising &amp; i18n</a></li>
         </ul>
       </div>
       <div class="sidebar-group">
-        <p class="sidebar-group__title">Maintenance & Support</p>
+        <p class="sidebar-group__title">Maintenance &amp; Support</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../updating-and-troubleshooting/">Updating & Troubleshooting</a></li>
+          <li><a class="sidebar-link" href="../updating-and-troubleshooting/">Updating &amp; Troubleshooting</a></li>
           <li><a class="sidebar-link" href="../changelog/">Changelog</a></li>
-          <li><a class="sidebar-link" href="../support/">Support & Contact</a></li>
+          <li><a class="sidebar-link" href="../support/">Support &amp; Contact</a></li>
         </ul>
       </div>
     </aside>
@@ -89,55 +100,66 @@
         <span aria-hidden="true">/</span>
         <span>Quick Order (List &amp; Bulk SKU, qty Paste)</span>
       </nav>
-      <span class="doc-eyebrow">07 · B2B & Bulk Ordering</span>
+      <span class="doc-eyebrow">07 · B2B &amp; Bulk Ordering</span>
       <h1>Quick Order (List &amp; Bulk <code>SKU, qty</code> Paste)</h1>
       <p class="doc-lead">Streamline shop replenishment and wholesale ordering with a dedicated Quick Order page supporting both interactive tables and spreadsheet pasting.</p>
+
       <h2 id="create-quick-order-page">1. Assign the <code>page.quick-order</code> Template</h2>
-<ol>
-  <li>In Shopify Admin, open <strong>Online Store → Pages → Add page</strong>.</li>
-  <li>Title the page <em>Quick Order</em> (handle <code>quick-order</code>).</li>
-  <li>In the right-hand <strong>Theme template</strong> dropdown, select <strong><code>page.quick-order</code></strong> and save.</li>
-  <li>Link <code>/pages/quick-order</code> from your <strong>Main menu</strong>, <strong>Footer menu</strong>, or <strong>Customer account menu</strong>. You can also add the <strong>Quick order</strong> section directly onto your home page.</li>
-</ol>
+      <ol>
+        <li>In Shopify Admin, open <strong>Online Store → Pages → Add page</strong>.</li>
+        <li>Title the page <em>Quick Order</em> (handle <code>quick-order</code>).</li>
+        <li>In the right-hand <strong>Theme template</strong> dropdown, select <strong><code>page.quick-order</code></strong> and save.</li>
+        <li>Link <code>/pages/quick-order</code> from your <strong>Main menu</strong>, <strong>Footer menu</strong>, or <strong>Customer account menu</strong>. You can also add the <strong>Quick order</strong> section directly onto your home page.</li>
+      </ol>
 
-<h2 id="quick-order-settings">2. Configure Quick Order Modes &amp; Sources</h2>
-<p>Open the <strong>Quick order</strong> section in the Theme Editor:</p>
-<ul>
-  <li><strong>Entry modes:</strong> Toggle <strong>Enable quick order list</strong> and/or <strong>Enable bulk SKU paste</strong>, and pick the <strong>Default entry mode</strong> (<code>Quick order list</code> or <code>Bulk SKU paste</code>).</li>
-  <li><strong>Catalog source:</strong> Choose a <strong>Source collection</strong> (falls back to <em>All products</em> if left blank) or set <strong>Single product override</strong> to list every variant of one high-volume product family (such as fasteners or spark plugs).</li>
-  <li><strong>Maximum variant rows:</strong> Display <code>12</code> to <code>80</code> variant rows (default <code>32</code>) with an instant client-side SKU/title filter bar and mobile card layout so long SKUs never wrap awkwardly on 375px screens.</li>
-</ul>
+      <h2 id="quick-order-settings">2. Configure Quick Order Modes &amp; Sources</h2>
+      <p>Open the <strong>Quick order</strong> section in the Theme Editor:</p>
+      <ul>
+        <li><strong>Entry modes:</strong> Toggle <strong>Enable quick order list</strong> and/or <strong>Enable bulk SKU paste</strong>, and pick the <strong>Default entry mode</strong> (<code>Quick order list</code> or <code>Bulk SKU paste</code>).</li>
+        <li><strong>Catalog source:</strong> Choose a <strong>Source collection</strong> (falls back to <em>All products</em> if left blank) or set <strong>Single product override</strong> to list every variant of one high-volume product family (such as fasteners or spark plugs).</li>
+        <li><strong>Maximum variant rows:</strong> Display <code>12</code> to <code>80</code> variant rows (default <code>32</code>) with an instant client-side SKU/title filter bar and mobile card layout so long SKUs never wrap awkwardly on 375px screens.</li>
+      </ul>
 
-<h2 id="bulk-sku-paste">3. Bulk SKU Paste Format (Excel / Google Sheets / CSV)</h2>
-<p>Buyers can paste lines directly from a spreadsheet or ERP export into the <strong>Bulk SKU paste</strong> tab. Caliber accepts <strong>commas</strong> (<code>,</code>), <strong>tabs</strong> (<code>\t</code> from Excel/Sheets), or <strong>semicolons</strong> (<code>;</code>). If quantity is omitted, it defaults to <code>1</code>. Duplicate SKUs in the same paste are automatically summed.</p>
+      <h2 id="bulk-sku-paste">3. Bulk SKU Paste Format (Excel / Google Sheets / CSV)</h2>
+      <p>Buyers can paste lines directly from a spreadsheet or ERP export into the <strong>Bulk SKU paste</strong> tab. Caliber accepts <strong>commas</strong> (<code>,</code>), <strong>tabs</strong> (<code>\t</code> from Excel/Sheets), or <strong>semicolons</strong> (<code>;</code>). If quantity is omitted, it defaults to <code>1</code>. Duplicate SKUs in the same paste are automatically summed.</p>
 
-<div class="code-block">
-  <div class="code-block__header">
-    <span>Accepted Bulk Paste Formats</span>
-    <button type="button" class="code-block__copy" data-copy-btn>Copy</button>
-  </div>
-  <pre><code>KTL-18V-IW500-B, 2
+      <div class="code-block">
+        <div class="code-block__header">
+          <span>Accepted Bulk Paste Formats</span>
+          <button type="button" class="code-block__copy" data-copy-btn>
+            <svg class="icon-copy" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <rect x="5.5" y="5.5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10.5 5.5V3.5C10.5 2.948 10.052 2.5 9.5 2.5H3.5C2.948 2.5 2.5 2.948 2.5 3.5V9.5C2.5 10.052 2.948 10.5 3.5 10.5H5.5" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            <svg class="icon-check" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3.5 8.25L6.5 11.25L12.5 5.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+            </svg>
+            <span data-copy-label>Copy</span>
+          </button>
+        </div>
+        <pre><code>KTL-18V-IW500-B, 2
 IG-M10X40-109-50	20
 8901234560012; 4
 ABK-6P-380-KIT</code></pre>
-</div>
+      </div>
 
-<h3>2-Step Validation &amp; Line Statuses</h3>
-<p>When the buyer clicks <strong>Validate SKUs</strong>, Caliber performs a two-step lookup against live store data requiring an <strong>exact case-insensitive match</strong> against <code>variant.sku</code> or <code>variant.barcode</code>, then reports one of five clear statuses per row before adding to bag:</p>
-<ul>
-  <li><strong>Available:</strong> Exact SKU/barcode matched, variant is in stock, and quantity satisfies all lot rules.</li>
-  <li><strong>Adjusted:</strong> Entered quantity was automatically adjusted to meet the variant's minimum, increment, or maximum quantity rule.</li>
-  <li><strong>Sold out:</strong> Exact SKU matched, but the variant is currently unavailable.</li>
-  <li><strong>Ambiguous:</strong> More than one variant in your catalog shares the exact same SKU text—Caliber provides links so the buyer can choose the intended product.</li>
-  <li><strong>SKU not found:</strong> No variant SKU or barcode matched that line.</li>
-</ul>
+      <h3>2-Step Validation &amp; Line Statuses</h3>
+      <p>When the buyer clicks <strong>Validate SKUs</strong>, Caliber performs a two-step lookup against live store data requiring an <strong>exact case-insensitive match</strong> against <code>variant.sku</code> or <code>variant.barcode</code>, then reports one of five clear statuses per row before adding to bag:</p>
+      <ul>
+        <li><strong>Available:</strong> Exact SKU/barcode matched, variant is in stock, and quantity satisfies all lot rules.</li>
+        <li><strong>Adjusted:</strong> Entered quantity was automatically adjusted to meet the variant's minimum, increment, or maximum quantity rule.</li>
+        <li><strong>Sold out:</strong> Exact SKU matched, but the variant is currently unavailable.</li>
+        <li><strong>Ambiguous:</strong> More than one variant in your catalog shares the exact same SKU text—Caliber provides links so the buyer can choose the intended product.</li>
+        <li><strong>SKU not found:</strong> No variant SKU or barcode matched that line.</li>
+      </ul>
 
-<h2 id="b2b-rules-po">4. Native B2B Quantity Rules, Volume Pricing &amp; PO Notes</h2>
-<ul>
-  <li><strong>Quantity rules (<code>variant.quantity_rule</code>):</strong> Minimums, case-pack increments, and maximums configured on variants in Shopify are enforced automatically in Product buy buttons, Cart drawer, and Quick Order.</li>
-  <li><strong>Volume price breaks (<code>variant.quantity_price_breaks</code>):</strong> Tiered pricing breaks display on product pages (when <strong>Show volume pricing tiers</strong> is checked on <strong>Product price</strong>) and recalculate live subtotals inside Quick Order.</li>
-  <li><strong>Order &amp; PO notes:</strong> Enable <strong>Enable order and PO note</strong> under <strong>Theme settings → Cart</strong> so buyers can enter Purchase Order numbers directly in the slide-out Cart drawer or Cart page.</li>
-</ul>
+      <h2 id="b2b-rules-po">4. Native B2B Quantity Rules, Volume Pricing &amp; PO Notes</h2>
+      <ul>
+        <li><strong>Quantity rules (<code>variant.quantity_rule</code>):</strong> Minimums, case-pack increments, and maximums configured on variants in Shopify are enforced automatically in Product buy buttons, Cart drawer, and Quick Order.</li>
+        <li><strong>Volume price breaks (<code>variant.quantity_price_breaks</code>):</strong> Tiered pricing breaks display on product pages (when <strong>Show volume pricing tiers</strong> is checked on <strong>Product price</strong>) and recalculate live subtotals inside Quick Order.</li>
+        <li><strong>Order &amp; PO notes:</strong> Enable <strong>Enable order and PO note</strong> under <strong>Theme settings → Cart</strong> so buyers can enter Purchase Order numbers directly in the slide-out Cart drawer or Cart page.</li>
+      </ul>
+
       <nav class="doc-pager" aria-label="Guide pagination">
         <a class="pager-link" href="../product-comparator/">
           <span class="pager-link__dir">Previous</span>
@@ -145,7 +167,7 @@ ABK-6P-380-KIT</code></pre>
         </a>
         <a class="pager-link pager-link--next" href="../product-merchandising-i18n/">
           <span class="pager-link__dir">Next</span>
-          <span class="pager-link__title">Product Page, Merchandising & i18n</span>
+          <span class="pager-link__title">Product Page, Merchandising &amp; i18n</span>
         </a>
       </nav>
     </main>
@@ -154,16 +176,16 @@ ABK-6P-380-KIT</code></pre>
       <p class="docs-toc__title">On this page</p>
       <ul class="toc-list">
         <li><a class="toc-link" href="#create-quick-order-page">1. Assign the page.quick-order Template</a></li>
-        <li><a class="toc-link" href="#quick-order-settings">2. Configure Quick Order Modes & Sources</a></li>
+        <li><a class="toc-link" href="#quick-order-settings">2. Configure Quick Order Modes &amp; Sources</a></li>
         <li><a class="toc-link" href="#bulk-sku-paste">3. Bulk SKU Paste Format (Excel / Google Sheets / CSV)</a></li>
-        <li><a class="toc-link" href="#b2b-rules-po">4. Native B2B Quantity Rules, Volume Pricing & PO Notes</a></li>
+        <li><a class="toc-link" href="#b2b-rules-po">4. Native B2B Quantity Rules, Volume Pricing &amp; PO Notes</a></li>
       </ul>
     </aside>
   </div>
 
   <footer class="site-footer">
     <div class="site-footer__inner">
-      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Syphus</div>
+      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Arturo Villalvazo</div>
       <div class="site-footer__links">
         <a href="../">Overview</a>
         <a href="../specs-and-pdfs/">Specs &amp; PDFs</a>
@@ -177,9 +199,9 @@ ABK-6P-380-KIT</code></pre>
   <dialog id="docs-search-dialog" class="search-dialog" aria-labelledby="docs-search-label">
     <div class="search-dialog__header">
       <label id="docs-search-label" class="visually-hidden" for="docs-search-input">Search Caliber documentation</label>
-      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-        <circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M12.25 12.25L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+      <svg class="search-dialog__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
       </svg>
       <input
         id="docs-search-input"
@@ -191,6 +213,14 @@ ABK-6P-380-KIT</code></pre>
       <button type="button" class="search-dialog__close" data-search-close>Esc</button>
     </div>
     <div id="docs-search-results" class="search-dialog__results" role="listbox" aria-label="Search results"></div>
+    <div class="search-dialog__footer">
+      <div class="search-dialog__hints">
+        <span>↑↓ Navigate</span>
+        <span>↵ Open</span>
+        <span>Esc Close</span>
+      </div>
+      <span>Caliber v1.0.0</span>
+    </div>
   </dialog>
 </body>
 </html>

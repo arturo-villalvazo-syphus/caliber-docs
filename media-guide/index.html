@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Image Sizes & Media Guide — Caliber Theme Documentation</title>
+  <title>Image Sizes &amp; Media Guide — Caliber Theme Documentation</title>
   <meta name="description" content="Exact aspect ratios and recommended pixel dimensions for every section in Caliber, plus best practices for keeping CLS near zero.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="stylesheet" href="../assets/docs.css">
   <script src="../assets/docs.js" defer></script>
@@ -23,26 +26,34 @@
           aria-controls="docs-sidebar"
           aria-label="Toggle documentation menu"
         >
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5H15.5M2.5 9H15.5M2.5 13.5H15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
           </svg>
         </button>
 
         <a class="brand-link" href="../">
-          <span class="brand-mark" aria-hidden="true">C</span>
-          <span>Caliber Docs</span>
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <rect width="22" height="22" rx="2" fill="#141413"/>
+              <path d="M13 6.5H8.75C7.231 6.5 6 7.731 6 9.25V12.75C6 14.269 7.231 15.5 8.75 15.5H13" stroke="#F7F6F2" stroke-width="1.65" stroke-linecap="square"/>
+              <rect x="14" y="13.5" width="2.5" height="2.5" fill="#B8291D"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">Caliber</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-sub">Docs</span>
         </a>
         <span class="version-pill">v1.0.0</span>
       </div>
 
       <div class="site-header__actions">
         <button type="button" class="search-trigger" data-search-open aria-label="Search documentation">
-          <span style="display:inline-flex;align-items:center;gap:0.45rem;">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <span class="search-trigger__inner">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
               <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
             </svg>
-            <span class="search-trigger__label">Search docs...</span>
+            <span class="search-trigger__label">Search documentation...</span>
           </span>
           <span class="kbd">Ctrl K</span>
         </button>
@@ -58,27 +69,27 @@
       <div class="sidebar-group">
         <p class="sidebar-group__title">Getting Started</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../index.html">Overview & Quick Start</a></li>
-          <li><a class="sidebar-link" href="../media-guide/" aria-current="page">Image Sizes & Media Guide</a></li>
-          <li><a class="sidebar-link" href="../design-system/">Color Schemes & Typography</a></li>
+          <li><a class="sidebar-link" href="../index.html">Overview &amp; Quick Start</a></li>
+          <li><a class="sidebar-link" href="../media-guide/" aria-current="page">Image Sizes &amp; Media Guide</a></li>
+          <li><a class="sidebar-link" href="../design-system/">Color Schemes &amp; Typography</a></li>
         </ul>
       </div>
       <div class="sidebar-group">
-        <p class="sidebar-group__title">Catalog & B2B Features</p>
+        <p class="sidebar-group__title">Catalog &amp; B2B Features</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../catalog-search-filters/">Large Catalogs, Filters & Search</a></li>
-          <li><a class="sidebar-link" href="../specs-and-pdfs/">Technical Specs & PDFs</a></li>
+          <li><a class="sidebar-link" href="../catalog-search-filters/">Large Catalogs, Filters &amp; Search</a></li>
+          <li><a class="sidebar-link" href="../specs-and-pdfs/">Technical Specs &amp; PDFs</a></li>
           <li><a class="sidebar-link" href="../product-comparator/">Side-by-Side Comparator</a></li>
-          <li><a class="sidebar-link" href="../quick-order/">Quick Order & Bulk SKU Paste</a></li>
-          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising & i18n</a></li>
+          <li><a class="sidebar-link" href="../quick-order/">Quick Order &amp; Bulk SKU Paste</a></li>
+          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising &amp; i18n</a></li>
         </ul>
       </div>
       <div class="sidebar-group">
-        <p class="sidebar-group__title">Maintenance & Support</p>
+        <p class="sidebar-group__title">Maintenance &amp; Support</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../updating-and-troubleshooting/">Updating & Troubleshooting</a></li>
+          <li><a class="sidebar-link" href="../updating-and-troubleshooting/">Updating &amp; Troubleshooting</a></li>
           <li><a class="sidebar-link" href="../changelog/">Changelog</a></li>
-          <li><a class="sidebar-link" href="../support/">Support & Contact</a></li>
+          <li><a class="sidebar-link" href="../support/">Support &amp; Contact</a></li>
         </ul>
       </div>
     </aside>
@@ -89,114 +100,176 @@
         <span aria-hidden="true">/</span>
         <span>Image Sizes &amp; Media Guide</span>
       </nav>
-      <span class="doc-eyebrow">02 · Media & Performance</span>
+      <span class="doc-eyebrow">02 · Media &amp; Performance</span>
       <h1>Image Sizes &amp; Media Guide</h1>
       <p class="doc-lead">Caliber reserves explicit media container geometry before images finish loading, preventing layout shifts across mixed catalog photography.</p>
+
+      <div class="ratio-grid" role="region" aria-label="Pedestal aspect ratio geometry reference">
+        <div class="ratio-card">
+          <div class="ratio-card__canvas">
+            <svg width="68" height="68" viewBox="0 0 68 68" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="66" height="66" fill="#F4F3EF" stroke="#73726E" stroke-width="1"/>
+              <rect x="9" y="9" width="50" height="50" stroke="#B8291D" stroke-width="1" stroke-dasharray="2 2"/>
+              <path d="M29 34H39M34 29V39" stroke="#141413" stroke-width="1.25"/>
+            </svg>
+          </div>
+          <span class="ratio-card__label">1 : 1 Square</span>
+          <span class="ratio-card__dims">1200 × 1200 px</span>
+          <span class="ratio-card__use">Caliber default card &amp; collection pedestal</span>
+        </div>
+
+        <div class="ratio-card">
+          <div class="ratio-card__canvas">
+            <svg width="80" height="60" viewBox="0 0 80 60" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="78" height="58" rx="3" fill="#F1F3F6" stroke="#73726E" stroke-width="1"/>
+              <rect x="8" y="8" width="64" height="44" rx="2" stroke="#B8291D" stroke-width="1" stroke-dasharray="2 2"/>
+              <path d="M34 30H46" stroke="#141413" stroke-width="1.25"/>
+            </svg>
+          </div>
+          <span class="ratio-card__label">4 : 3 Landscape</span>
+          <span class="ratio-card__dims">1200 × 900 px</span>
+          <span class="ratio-card__use">Piston default cards, hotspots &amp; banners</span>
+        </div>
+
+        <div class="ratio-card">
+          <div class="ratio-card__canvas">
+            <svg width="88" height="55" viewBox="0 0 88 55" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="86" height="53" fill="#F4F3EF" stroke="#73726E" stroke-width="1"/>
+              <rect x="7" y="7" width="74" height="41" stroke="#B8291D" stroke-width="1" stroke-dasharray="2 2"/>
+              <path d="M36 27.5H52" stroke="#141413" stroke-width="1.25"/>
+            </svg>
+          </div>
+          <span class="ratio-card__label">16 : 10 Wide</span>
+          <span class="ratio-card__dims">1920 × 1200 px</span>
+          <span class="ratio-card__use">Hero slideshow &amp; Before / after stage</span>
+        </div>
+
+        <div class="ratio-card">
+          <div class="ratio-card__canvas">
+            <svg width="54" height="68" viewBox="0 0 54 68" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="52" height="66" fill="#F4F3EF" stroke="#73726E" stroke-width="1"/>
+              <rect x="7" y="7" width="40" height="54" stroke="#B8291D" stroke-width="1" stroke-dasharray="2 2"/>
+              <path d="M27 28V40" stroke="#141413" stroke-width="1.25"/>
+            </svg>
+          </div>
+          <span class="ratio-card__label">4 : 5 Portrait</span>
+          <span class="ratio-card__dims">1200 × 1500 px</span>
+          <span class="ratio-card__use">Tall vertical equipment &amp; safety gear</span>
+        </div>
+      </div>
+
       <h2 id="recommended-dimensions">Recommended Dimensions by Section &amp; Block</h2>
-<p>Shopify automatically generates responsive <code>srcset</code> sizes from your uploaded masters. Upload clean, uncompressed or lightly compressed JPG, PNG, or WebP masters matching the target dimensions below.</p>
+      <p>Shopify automatically generates responsive <code>srcset</code> sizes from your uploaded masters. Upload clean, uncompressed or lightly compressed JPG, PNG, or WebP masters matching the target dimensions below.</p>
 
-<div class="table-wrap">
-  <table>
-    <thead>
-      <tr>
-        <th>Section / Setting</th>
-        <th>Available Ratios</th>
-        <th>Recommended Size</th>
-        <th>Notes</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>Header → Logo image</strong></td>
-        <td>Auto (width 60–240px)</td>
-        <td><code>400 × 120 px</code> (or SVG)</td>
-        <td>Default width is <code>140px</code>. Use transparent PNG or crisp SVG.</td>
-      </tr>
-      <tr>
-        <td><strong>Theme settings → Favicon</strong></td>
-        <td>Square (1:1)</td>
-        <td><code>512 × 512 px</code></td>
-        <td>Automatically scaled down to <code>32 × 32 px</code> by Shopify.</td>
-      </tr>
-      <tr>
-        <td><strong>Hero slideshow → Slide</strong></td>
-        <td><code>4 / 3</code>, <code>16 / 10</code>, <code>1 / 1</code></td>
-        <td><code>1600 × 1200 px</code> (4:3)<br><code>1920 × 1200 px</code> (16:10)</td>
-        <td>Slide 1 is prioritized as the LCP image (<code>fetchpriority="high"</code>).</td>
-      </tr>
-      <tr>
-        <td><strong>Theme settings → Product cards</strong></td>
-        <td><code>1 / 1</code>, <code>4 / 3</code>, <code>4 / 5</code>, <code>Adapt</code></td>
-        <td><code>1200 × 1200 px</code> (1:1)<br><code>1200 × 900 px</code> (4:3)<br><code>1200 × 1500 px</code> (4:5)</td>
-        <td>Preset <strong>Caliber</strong> defaults to <code>Square (1:1)</code>; <strong>Piston</strong> defaults to <code>Landscape (4:3)</code>.</td>
-      </tr>
-      <tr>
-        <td><strong>Product information / Featured product</strong></td>
-        <td><code>Adapt</code>, <code>1 / 1</code>, <code>4 / 3</code>, <code>4 / 5</code></td>
-        <td><code>1600 × 1600 px</code> or <code>1600 × 1200 px</code></td>
-        <td>High-res uploads ≥ 1600px make the 2× <strong>Enable image zoom modal</strong> sharp.</td>
-      </tr>
-      <tr>
-        <td><strong>Collections list / Featured collections</strong></td>
-        <td><code>1 / 1</code>, <code>4 / 3</code>, <code>16 / 10</code></td>
-        <td><code>1200 × 1200 px</code> or <code>1200 × 900 px</code></td>
-        <td>Controlled via <strong>Image aspect ratio</strong> setting.</td>
-      </tr>
-      <tr>
-        <td><strong>Image hotspots</strong></td>
-        <td><code>4 / 3</code>, <code>16 / 10</code>, <code>1 / 1</code></td>
-        <td><code>1600 × 1200 px</code></td>
-        <td>Use clear exploded assembly diagrams or workshop scenes (up to 8 pins).</td>
-      </tr>
-      <tr>
-        <td><strong>Before and after</strong></td>
-        <td><code>16 / 10</code>, <code>4 / 3</code>, <code>1 / 1</code></td>
-        <td><code>1600 × 1000 px</code></td>
-        <td><strong>Critical:</strong> Upload identical pixel dimensions for both <strong>Before image</strong> and <strong>After image</strong>.</td>
-      </tr>
-      <tr>
-        <td><strong>Image with text / Promotional tile</strong></td>
-        <td><code>4 / 3</code>, <code>16 / 10</code>, <code>1 / 1</code>, <code>Adapt</code></td>
-        <td><code>1200 × 900 px</code></td>
-        <td>Supports <strong>Image fit</strong> (<code>Fill stage</code> or <code>Contain within stage</code>).</td>
-      </tr>
-      <tr>
-        <td><strong>Press citation → Publication logo</strong></td>
-        <td>Auto</td>
-        <td><code>80 px</code> height (PNG/SVG)</td>
-        <td>Used inside <strong>Promotional grid</strong> (Press coverage preset).</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Section / Setting</th>
+              <th>Available Ratios</th>
+              <th>Recommended Size</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Header → Logo image</strong></td>
+              <td>Auto (width 60–240px)</td>
+              <td><code>400 × 120 px</code> (or SVG)</td>
+              <td>Default width is <code>140px</code>. Use transparent PNG or crisp SVG.</td>
+            </tr>
+            <tr>
+              <td><strong>Theme settings → Favicon</strong></td>
+              <td>Square (1:1)</td>
+              <td><code>512 × 512 px</code></td>
+              <td>Automatically scaled down to <code>32 × 32 px</code> by Shopify.</td>
+            </tr>
+            <tr>
+              <td><strong>Hero slideshow → Slide</strong></td>
+              <td><code>4 / 3</code>, <code>16 / 10</code>, <code>1 / 1</code></td>
+              <td><code>1600 × 1200 px</code> (4:3)<br><code>1920 × 1200 px</code> (16:10)</td>
+              <td>Slide 1 is prioritized as the LCP image (<code>fetchpriority="high"</code>).</td>
+            </tr>
+            <tr>
+              <td><strong>Theme settings → Product cards</strong></td>
+              <td><code>1 / 1</code>, <code>4 / 3</code>, <code>4 / 5</code>, <code>Adapt</code></td>
+              <td><code>1200 × 1200 px</code> (1:1)<br><code>1200 × 900 px</code> (4:3)<br><code>1200 × 1500 px</code> (4:5)</td>
+              <td>Preset <strong>Caliber</strong> defaults to <code>Square (1:1)</code>; <strong>Piston</strong> defaults to <code>Landscape (4:3)</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>Product information / Featured product</strong></td>
+              <td><code>Adapt</code>, <code>1 / 1</code>, <code>4 / 3</code>, <code>4 / 5</code></td>
+              <td><code>1600 × 1600 px</code> or <code>1600 × 1200 px</code></td>
+              <td>High-res uploads ≥ 1600px make the 2× <strong>Enable image zoom modal</strong> sharp.</td>
+            </tr>
+            <tr>
+              <td><strong>Collections list / Featured collections</strong></td>
+              <td><code>1 / 1</code>, <code>4 / 3</code>, <code>16 / 10</code></td>
+              <td><code>1200 × 1200 px</code> or <code>1200 × 900 px</code></td>
+              <td>Controlled via <strong>Image aspect ratio</strong> setting.</td>
+            </tr>
+            <tr>
+              <td><strong>Image hotspots</strong></td>
+              <td><code>4 / 3</code>, <code>16 / 10</code>, <code>1 / 1</code></td>
+              <td><code>1600 × 1200 px</code></td>
+              <td>Use clear exploded assembly diagrams or workshop scenes (up to 8 pins).</td>
+            </tr>
+            <tr>
+              <td><strong>Before and after</strong></td>
+              <td><code>16 / 10</code>, <code>4 / 3</code>, <code>1 / 1</code></td>
+              <td><code>1600 × 1000 px</code></td>
+              <td><strong>Critical:</strong> Upload identical pixel dimensions for both <strong>Before image</strong> and <strong>After image</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Image with text / Promotional tile</strong></td>
+              <td><code>4 / 3</code>, <code>16 / 10</code>, <code>1 / 1</code>, <code>Adapt</code></td>
+              <td><code>1200 × 900 px</code></td>
+              <td>Supports <strong>Image fit</strong> (<code>Fill stage</code> or <code>Contain within stage</code>).</td>
+            </tr>
+            <tr>
+              <td><strong>Press citation → Publication logo</strong></td>
+              <td>Auto</td>
+              <td><code>80 px</code> height (PNG/SVG)</td>
+              <td>Used inside <strong>Promotional grid</strong> (Press coverage preset).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-<h2 id="zero-cls-mixed-photos">How to Maintain CLS ≈ 0 with Mixed Supplier Photography</h2>
-<p>Industrial and automotive catalogs frequently mix tall tools (<code>2:3</code>), wide exhausts or radiators (<code>16:9</code>), square studio boxes (<code>1:1</code>), and occasional items without a photo. Caliber solves alignment without cropping off product details:</p>
-<ol>
-  <li>Go to <strong>Theme settings → Product cards</strong>.</li>
-  <li>Keep <strong>Media aspect ratio</strong> on a fixed ratio (<code>Square (1:1)</code> or <code>Landscape (4:3)</code>) instead of <code>Adapt to image</code>.</li>
-  <li>Set <strong>Media image fit</strong> to <strong>Contain within pedestal</strong> and keep <strong>Media container padding</strong> around <code>16px–24px</code> (default <code>20px</code>).</li>
-  <li>Configure <strong>Product media background</strong> inside your active <strong>Color scheme</strong> (for example <code>#F4F3EF</code> or <code>#FFFFFF</code>). Every card pedestal renders with uniform height, and products without an image display a matching-ratio technical placeholder.</li>
-</ol>
+      <h2 id="zero-cls-mixed-photos">How to Maintain CLS ≈ 0 with Mixed Supplier Photography</h2>
+      <p>Industrial and automotive catalogs frequently mix tall tools (<code>2:3</code>), wide exhausts or radiators (<code>16:9</code>), square studio boxes (<code>1:1</code>), and occasional items without a photo. Caliber solves alignment without cropping off product details:</p>
+      <ol>
+        <li>Go to <strong>Theme settings → Product cards</strong>.</li>
+        <li>Keep <strong>Media aspect ratio</strong> on a fixed ratio (<code>Square (1:1)</code> or <code>Landscape (4:3)</code>) instead of <code>Adapt to image</code>.</li>
+        <li>Set <strong>Media image fit</strong> to <strong>Contain within pedestal</strong> and keep <strong>Media container padding</strong> around <code>16px–24px</code> (default <code>20px</code>).</li>
+        <li>Configure <strong>Product media background</strong> inside your active <strong>Color scheme</strong> (for example <code>#F4F3EF</code> or <code>#FFFFFF</code>). Every card pedestal renders with uniform height, and products without an image display a matching-ratio technical placeholder.</li>
+      </ol>
 
-<div class="callout callout--tip">
-  <span class="callout__title">Tip · Hover Second Image Cross-Fade</span>
-  <p>Enable <strong>Show second image on hover</strong> in <strong>Theme settings → Product cards</strong>. On desktop pointers, hovering smoothly fades out the primary image before fading in the second product image so studio photos never double-expose.</p>
-</div>
+      <div class="callout callout--tip">
+        <div class="callout__header">
+          <svg class="callout__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <circle cx="8" cy="8" r="6.25" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M5.25 8.15L7.1 10L10.9 6.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+          </svg>
+          <span class="callout__title">Hover Second Image Cross-Fade</span>
+        </div>
+        <p>Enable <strong>Show second image on hover</strong> in <strong>Theme settings → Product cards</strong>. On desktop pointers, hovering smoothly fades out the primary image before fading in the second product image so studio photos never double-expose.</p>
+      </div>
 
-<h2 id="focal-points-rich-media">Focal Points, Video &amp; 3D Models</h2>
-<ul>
-  <li><strong>Focal points:</strong> Whenever you select <strong>Fill pedestal</strong> or <strong>Fill stage</strong> (<code>cover</code> mode) on lifestyle photos or Hero slides, click the image inside the Shopify Admin or Theme Editor and set a <strong>Focal point</strong> so key hardware stays centered across screen sizes.</li>
-  <li><strong>Rich product media:</strong> Inside <strong>Product information</strong> and <strong>Featured product</strong>, Caliber natively renders Shopify-hosted MP4 videos (with optional <strong>Enable video looping</strong>), lazy-loaded YouTube/Vimeo embeds, and interactive 3D models (<code>.glb</code>/<code>.usdz</code>) with AR Quick Look.</li>
-</ul>
+      <h2 id="focal-points-rich-media">Focal Points, Video &amp; 3D Models</h2>
+      <ul>
+        <li><strong>Focal points:</strong> Whenever you select <strong>Fill pedestal</strong> or <strong>Fill stage</strong> (<code>cover</code> mode) on lifestyle photos or Hero slides, click the image inside the Shopify Admin or Theme Editor and set a <strong>Focal point</strong> so key hardware stays centered across screen sizes.</li>
+        <li><strong>Rich product media:</strong> Inside <strong>Product information</strong> and <strong>Featured product</strong>, Caliber natively renders Shopify-hosted MP4 videos (with optional <strong>Enable video looping</strong>), lazy-loaded YouTube/Vimeo embeds, and interactive 3D models (<code>.glb</code>/<code>.usdz</code>) with AR Quick Look.</li>
+      </ul>
+
       <nav class="doc-pager" aria-label="Guide pagination">
         <a class="pager-link" href="../">
           <span class="pager-link__dir">Previous</span>
-          <span class="pager-link__title">Overview & Quick Start</span>
+          <span class="pager-link__title">Overview &amp; Quick Start</span>
         </a>
         <a class="pager-link pager-link--next" href="../design-system/">
           <span class="pager-link__dir">Next</span>
-          <span class="pager-link__title">Color Schemes & Typography</span>
+          <span class="pager-link__title">Color Schemes &amp; Typography</span>
         </a>
       </nav>
     </main>
@@ -204,16 +277,16 @@
     <aside class="docs-toc" aria-label="On this page">
       <p class="docs-toc__title">On this page</p>
       <ul class="toc-list">
-        <li><a class="toc-link" href="#recommended-dimensions">Recommended Dimensions by Section & Block</a></li>
+        <li><a class="toc-link" href="#recommended-dimensions">Recommended Dimensions by Section &amp; Block</a></li>
         <li><a class="toc-link" href="#zero-cls-mixed-photos">How to Maintain CLS ≈ 0 with Mixed Supplier Photography</a></li>
-        <li><a class="toc-link" href="#focal-points-rich-media">Focal Points, Video & 3D Models</a></li>
+        <li><a class="toc-link" href="#focal-points-rich-media">Focal Points, Video &amp; 3D Models</a></li>
       </ul>
     </aside>
   </div>
 
   <footer class="site-footer">
     <div class="site-footer__inner">
-      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Syphus</div>
+      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Arturo Villalvazo</div>
       <div class="site-footer__links">
         <a href="../">Overview</a>
         <a href="../specs-and-pdfs/">Specs &amp; PDFs</a>
@@ -227,9 +300,9 @@
   <dialog id="docs-search-dialog" class="search-dialog" aria-labelledby="docs-search-label">
     <div class="search-dialog__header">
       <label id="docs-search-label" class="visually-hidden" for="docs-search-input">Search Caliber documentation</label>
-      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-        <circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M12.25 12.25L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+      <svg class="search-dialog__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
       </svg>
       <input
         id="docs-search-input"
@@ -241,6 +314,14 @@
       <button type="button" class="search-dialog__close" data-search-close>Esc</button>
     </div>
     <div id="docs-search-results" class="search-dialog__results" role="listbox" aria-label="Search results"></div>
+    <div class="search-dialog__footer">
+      <div class="search-dialog__hints">
+        <span>↑↓ Navigate</span>
+        <span>↵ Open</span>
+        <span>Esc Close</span>
+      </div>
+      <span>Caliber v1.0.0</span>
+    </div>
   </dialog>
 </body>
 </html>

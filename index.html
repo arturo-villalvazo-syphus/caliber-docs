@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Caliber Shopify Theme Documentation — Overview & Quick Start</title>
+  <title>Caliber Shopify Theme Documentation — Overview &amp; Quick Start</title>
   <meta name="description" content="Official merchant documentation for the Caliber Shopify theme (v1.0.0) and its Caliber (Hardware) and Piston (Auto) presets.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="stylesheet" href="./assets/docs.css">
   <script src="./assets/docs.js" defer></script>
@@ -23,26 +26,34 @@
           aria-controls="docs-sidebar"
           aria-label="Toggle documentation menu"
         >
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5H15.5M2.5 9H15.5M2.5 13.5H15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
           </svg>
         </button>
 
         <a class="brand-link" href="./">
-          <span class="brand-mark" aria-hidden="true">C</span>
-          <span>Caliber Docs</span>
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <rect width="22" height="22" rx="2" fill="#141413"/>
+              <path d="M13 6.5H8.75C7.231 6.5 6 7.731 6 9.25V12.75C6 14.269 7.231 15.5 8.75 15.5H13" stroke="#F7F6F2" stroke-width="1.65" stroke-linecap="square"/>
+              <rect x="14" y="13.5" width="2.5" height="2.5" fill="#B8291D"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">Caliber</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-sub">Docs</span>
         </a>
         <span class="version-pill">v1.0.0</span>
       </div>
 
       <div class="site-header__actions">
         <button type="button" class="search-trigger" data-search-open aria-label="Search documentation">
-          <span style="display:inline-flex;align-items:center;gap:0.45rem;">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <span class="search-trigger__inner">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
               <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
             </svg>
-            <span class="search-trigger__label">Search docs...</span>
+            <span class="search-trigger__label">Search documentation...</span>
           </span>
           <span class="kbd">Ctrl K</span>
         </button>
@@ -58,125 +69,361 @@
       <div class="sidebar-group">
         <p class="sidebar-group__title">Getting Started</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="index.html" aria-current="page">Overview & Quick Start</a></li>
-          <li><a class="sidebar-link" href="./media-guide/">Image Sizes & Media Guide</a></li>
-          <li><a class="sidebar-link" href="./design-system/">Color Schemes & Typography</a></li>
+          <li><a class="sidebar-link" href="index.html" aria-current="page">Overview &amp; Quick Start</a></li>
+          <li><a class="sidebar-link" href="./media-guide/">Image Sizes &amp; Media Guide</a></li>
+          <li><a class="sidebar-link" href="./design-system/">Color Schemes &amp; Typography</a></li>
         </ul>
       </div>
       <div class="sidebar-group">
-        <p class="sidebar-group__title">Catalog & B2B Features</p>
+        <p class="sidebar-group__title">Catalog &amp; B2B Features</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="./catalog-search-filters/">Large Catalogs, Filters & Search</a></li>
-          <li><a class="sidebar-link" href="./specs-and-pdfs/">Technical Specs & PDFs</a></li>
+          <li><a class="sidebar-link" href="./catalog-search-filters/">Large Catalogs, Filters &amp; Search</a></li>
+          <li><a class="sidebar-link" href="./specs-and-pdfs/">Technical Specs &amp; PDFs</a></li>
           <li><a class="sidebar-link" href="./product-comparator/">Side-by-Side Comparator</a></li>
-          <li><a class="sidebar-link" href="./quick-order/">Quick Order & Bulk SKU Paste</a></li>
-          <li><a class="sidebar-link" href="./product-merchandising-i18n/">Product Page, Merchandising & i18n</a></li>
+          <li><a class="sidebar-link" href="./quick-order/">Quick Order &amp; Bulk SKU Paste</a></li>
+          <li><a class="sidebar-link" href="./product-merchandising-i18n/">Product Page, Merchandising &amp; i18n</a></li>
         </ul>
       </div>
       <div class="sidebar-group">
-        <p class="sidebar-group__title">Maintenance & Support</p>
+        <p class="sidebar-group__title">Maintenance &amp; Support</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="./updating-and-troubleshooting/">Updating & Troubleshooting</a></li>
+          <li><a class="sidebar-link" href="./updating-and-troubleshooting/">Updating &amp; Troubleshooting</a></li>
           <li><a class="sidebar-link" href="./changelog/">Changelog</a></li>
-          <li><a class="sidebar-link" href="./support/">Support & Contact</a></li>
+          <li><a class="sidebar-link" href="./support/">Support &amp; Contact</a></li>
         </ul>
       </div>
     </aside>
 
     <main id="main-content" class="docs-main" tabindex="-1">
-      
-      <span class="doc-eyebrow">Caliber v1.0.0 · Theme Guide</span>
-      <h1>Caliber Theme Documentation</h1>
-      <p class="doc-lead">Complete setup and operations manual for Caliber—an Online Store 2.0 Shopify theme built for 500+ SKU hardware, industrial supply, and automotive aftermarket catalogs.</p>
-      <div class="callout callout--info">
-  <span class="callout__title">Built for Shopify Theme Store Standards</span>
-  <p>Caliber v1.0.0 requires <strong>zero third-party apps</strong> for core storefront features, enforces <strong>WCAG 2.2 AA</strong> keyboard accessibility, supports <strong>RTL</strong> layouts natively, and keeps layout shift near zero (<code>CLS ≈ 0</code>) across mixed supplier photography.</p>
-</div>
+      <section class="home-hero">
+        <div class="home-hero__kicker">
+          <span class="home-hero__dot" aria-hidden="true"></span>
+          <span>Caliber by Syphus · Shopify Online Store 2.0</span>
+        </div>
+        <h1>Caliber Theme Documentation</h1>
+        <p class="doc-lead">Complete setup and operations manual for Caliber—built for 500+ SKU hardware, industrial supply, and automotive aftermarket storefronts.</p>
 
-<h2 id="presets-overview">Two Presets Included: Caliber &amp; Piston</h2>
-<p>Your purchase includes one unified Online Store 2.0 codebase with two pre-configured presets selectable from <strong>Theme settings</strong>. Every section, Theme Block, and metafield feature works identically across both presets.</p>
+        <div class="home-hero__actions">
+          <button type="button" class="hero-search" data-search-open aria-label="Search documentation guides and settings">
+            <span class="hero-search__left">
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+              <span>Search sections, metafields, SKUs...</span>
+            </span>
+            <span class="kbd">/</span>
+          </button>
+          <a class="btn-quiet" href="#five-step-quickstart">5-Step Quick Start</a>
+          <a class="btn-quiet" href="./support/">Support Portal</a>
+        </div>
 
-<div class="table-wrap">
-  <table>
-    <thead>
-      <tr>
-        <th>Attribute</th>
-        <th>Preset 1: Caliber (Default)</th>
-        <th>Preset 2: Piston</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>Target industry</strong></td>
-        <td>Hardware, tools, fasteners, MRO &amp; industrial equipment</td>
-        <td>Automotive aftermarket, OEM replacement parts, wheels &amp; fleet</td>
-      </tr>
-      <tr>
-        <td><strong>Catalog profile</strong></td>
-        <td>Lots (500+ SKUs)</td>
-        <td>Lots (500+ SKUs)</td>
-      </tr>
-      <tr>
-        <td><strong>Typography</strong></td>
-        <td><code>Inter</code> headings &amp; body + <code>IBM Plex Mono</code> (bulk CSV input)</td>
-        <td><code>Manrope</code> headings, <code>Plus Jakarta Sans</code> body + <code>IBM Plex Mono</code></td>
-      </tr>
-      <tr>
-        <td><strong>Card media ratio</strong></td>
-        <td>Square (1:1) · Contain within pedestal</td>
-        <td>Landscape (4:3) · Contain within pedestal</td>
-      </tr>
-      <tr>
-        <td><strong>Geometry &amp; icons</strong></td>
-        <td>0px media / 2px button radii · Sharp corners</td>
-        <td>6px media / 4px button radii · Rounded corners</td>
-      </tr>
-      <tr>
-        <td><strong>Header &amp; Footer schemes</strong></td>
-        <td>Light alabaster header (<code>scheme-1</code>) &amp; surface footer (<code>scheme-2</code>)</td>
-        <td>Obsidian dark header &amp; footer (<code>scheme-3</code>)</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+        <div class="spec-strip" role="region" aria-label="Theme engineering specifications">
+          <div class="spec-strip__cell">
+            <span class="spec-strip__label">Architecture</span>
+            <span class="spec-strip__val">OS 2.0 + Theme Blocks</span>
+          </div>
+          <div class="spec-strip__cell">
+            <span class="spec-strip__label">Dependencies</span>
+            <span class="spec-strip__val">Zero Core Apps</span>
+          </div>
+          <div class="spec-strip__cell">
+            <span class="spec-strip__label">Accessibility &amp; i18n</span>
+            <span class="spec-strip__val">WCAG 2.2 AA · Native RTL</span>
+          </div>
+          <div class="spec-strip__cell">
+            <span class="spec-strip__label">Layout Stability</span>
+            <span class="spec-strip__val t-num">CLS ≈ 0 Pedestals</span>
+          </div>
+        </div>
+      </section>
 
-<h2 id="five-step-quickstart">5-Step Quick Start After Installation</h2>
-<ol>
-  <li><strong>Choose your starting preset:</strong> Open <strong>Online Store → Themes → Customize → Theme settings</strong> and confirm your active preset (<strong>Caliber</strong> or <strong>Piston</strong>), upload your <strong>Logo image</strong> in the <strong>Header</strong> section, and add your <strong>Favicon image</strong>.</li>
-  <li><strong>Verify navigation menus:</strong> In <strong>Content → Menus</strong> (or <strong>Online Store → Navigation</strong>), make sure <code>main-menu</code> is connected in <strong>Header → Menu</strong>, <code>footer</code> is connected in <strong>Footer → Menu</strong>, and <code>customer-account-main-menu</code> is configured for <code>&lt;shopify-account&gt;</code>.</li>
-  <li><strong>Enable SKU search &amp; Search &amp; Discovery filters:</strong> In <strong>Theme settings → Search behavior</strong>, keep <strong>Include SKU and barcode fields in predictive search</strong> checked. Install Shopify's free <strong>Search &amp; Discovery</strong> app to publish faceted collection filters and native color swatches.</li>
-  <li><strong>Set up product metafields for specs &amp; PDFs:</strong> In <strong>Settings → Custom data → Products</strong>, create the discrete metafields you want to display (for example <code>custom.mpn</code>, <code>custom.voltage</code>, <code>specs.documents</code>) and map them inside the <strong>Technical specifications</strong> and <strong>PDF documentation</strong> blocks on your product template.</li>
-  <li><strong>Publish your Quick Order page:</strong> In <strong>Online Store → Pages</strong>, create a page titled <em>Quick Order</em> and assign the <strong><code>page.quick-order</code></strong> theme template so B2B and repeat buyers can order from a table or paste <code>SKU, qty</code> lists.</li>
-</ol>
+      <h2 id="presets-overview">Two Presets Included: Caliber &amp; Piston</h2>
+      <p>Your purchase includes one unified Online Store 2.0 codebase with two pre-configured presets selectable from <strong>Theme settings</strong>. Every section, Theme Block, and metafield feature works identically across both presets.</p>
 
-<h2 id="core-guides">Explore the Documentation</h2>
-<div class="card-grid card-grid--two">
-  <a class="doc-card" href="media-guide/">
-    <span class="doc-card__eyebrow">02 · Media &amp; CLS</span>
-    <h3 class="doc-card__title">Image Sizes &amp; Media Guide</h3>
-    <p class="doc-card__desc">Recommended pixel dimensions, aspect ratios per section, and keeping CLS ≈ 0 with mixed supplier photos.</p>
-  </a>
-  <a class="doc-card" href="catalog-search-filters/">
-    <span class="doc-card__eyebrow">04 · Catalog &amp; Search</span>
-    <h3 class="doc-card__title">Large Catalogs (500+ SKUs), Filters &amp; Search</h3>
-    <p class="doc-card__desc">Grid/List toggle, pagination modes, subcollections, SKU predictive search, and Search &amp; Discovery setup.</p>
-  </a>
-  <a class="doc-card" href="specs-and-pdfs/">
-    <span class="doc-card__eyebrow">05 · Specs &amp; PDFs</span>
-    <h3 class="doc-card__title">Technical Specs Table &amp; Downloadable PDFs</h3>
-    <p class="doc-card__desc">Copy-paste metafield mappings, JSON specs, Shopify Files uploads, and external datasheet links.</p>
-  </a>
-  <a class="doc-card" href="quick-order/">
-    <span class="doc-card__eyebrow">07 · Quick Order</span>
-    <h3 class="doc-card__title">Quick Order List &amp; Bulk SKU Paste</h3>
-    <p class="doc-card__desc">Configure <code>page.quick-order</code>, spreadsheet pasting, and native B2B quantity rules and volume pricing.</p>
-  </a>
-</div>
+      <div class="preset-grid">
+        <article class="preset-card">
+          <div class="preset-preview preset-preview--caliber" aria-hidden="true">
+            <div class="preset-preview__bar">
+              <span>Caliber</span>
+              <span class="preset-preview__dots">
+                <span style="background:#FFFFFF;border:1px solid #C9C6BE;"></span>
+                <span style="background:#F4F3EF;border:1px solid #C9C6BE;"></span>
+                <span style="background:#141413;"></span>
+                <span style="background:#B8291D;"></span>
+              </span>
+            </div>
+            <div class="preset-preview__stage">
+              <div class="preset-plinth">
+                <div class="preset-plinth__box preset-plinth__box--caliber">
+                  <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                    <rect x="4" y="4" width="20" height="20" stroke="currentColor" stroke-width="1.25" stroke-dasharray="2 2"/>
+                    <path d="M9 14H19M14 9V19" stroke="currentColor" stroke-width="1.25"/>
+                  </svg>
+                </div>
+                <span class="preset-plinth__line"></span>
+                <span class="preset-plinth__line preset-plinth__line--short"></span>
+              </div>
+              <div class="preset-plinth">
+                <div class="preset-plinth__box preset-plinth__box--caliber">
+                  <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                    <rect x="4" y="4" width="20" height="20" stroke="currentColor" stroke-width="1.25" stroke-dasharray="2 2"/>
+                    <circle cx="14" cy="14" r="4.5" stroke="currentColor" stroke-width="1.25"/>
+                  </svg>
+                </div>
+                <span class="preset-plinth__line"></span>
+                <span class="preset-plinth__line preset-plinth__line--short"></span>
+              </div>
+            </div>
+          </div>
+          <div class="preset-card__body">
+            <span class="preset-card__meta">Preset 1 (Default) · 1:1 Plinth · 0px Radius</span>
+            <h3 class="preset-card__title">Caliber — Hardware &amp; Industrial</h3>
+            <p class="preset-card__desc">Gallery alabaster and warm limestone surfaces paired with <code>Inter</code> typography and sharp architectural corners.</p>
+          </div>
+        </article>
+
+        <article class="preset-card">
+          <div class="preset-preview preset-preview--piston" aria-hidden="true">
+            <div class="preset-preview__bar">
+              <span>PISTON</span>
+              <span class="preset-preview__dots">
+                <span style="background:#0D0F12;border:1px solid #4A505A;"></span>
+                <span style="background:#F1F3F6;"></span>
+                <span style="background:#A61919;"></span>
+                <span style="background:#D4AF82;"></span>
+              </span>
+            </div>
+            <div class="preset-preview__stage">
+              <div class="preset-plinth">
+                <div class="preset-plinth__box preset-plinth__box--piston">
+                  <svg width="32" height="24" viewBox="0 0 32 24" fill="none">
+                    <rect x="3" y="3" width="26" height="18" rx="3" stroke="currentColor" stroke-width="1.25" stroke-dasharray="2 2"/>
+                    <circle cx="16" cy="12" r="4" stroke="currentColor" stroke-width="1.25"/>
+                  </svg>
+                </div>
+                <span class="preset-plinth__line"></span>
+                <span class="preset-plinth__line preset-plinth__line--short"></span>
+              </div>
+              <div class="preset-plinth">
+                <div class="preset-plinth__box preset-plinth__box--piston">
+                  <svg width="32" height="24" viewBox="0 0 32 24" fill="none">
+                    <rect x="3" y="3" width="26" height="18" rx="3" stroke="currentColor" stroke-width="1.25" stroke-dasharray="2 2"/>
+                    <path d="M11 12H21" stroke="currentColor" stroke-width="1.25"/>
+                  </svg>
+                </div>
+                <span class="preset-plinth__line"></span>
+                <span class="preset-plinth__line preset-plinth__line--short"></span>
+              </div>
+            </div>
+          </div>
+          <div class="preset-card__body">
+            <span class="preset-card__meta">Preset 2 · 4:3 Plinth · 6px Radius</span>
+            <h3 class="preset-card__title">Piston — Automotive &amp; OEM</h3>
+            <p class="preset-card__desc">Obsidian monolith header and brushed aluminum plinths paired with <code>Manrope</code> and <code>Plus Jakarta Sans</code>.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Attribute</th>
+              <th>Preset 1: Caliber (Default)</th>
+              <th>Preset 2: Piston</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Target industry</strong></td>
+              <td>Hardware, tools, fasteners, MRO &amp; industrial equipment</td>
+              <td>Automotive aftermarket, OEM replacement parts, wheels &amp; fleet</td>
+            </tr>
+            <tr>
+              <td><strong>Catalog profile</strong></td>
+              <td>Lots (500+ SKUs)</td>
+              <td>Lots (500+ SKUs)</td>
+            </tr>
+            <tr>
+              <td><strong>Typography</strong></td>
+              <td><code>Inter</code> headings &amp; body + <code>IBM Plex Mono</code> (bulk CSV input)</td>
+              <td><code>Manrope</code> headings, <code>Plus Jakarta Sans</code> body + <code>IBM Plex Mono</code></td>
+            </tr>
+            <tr>
+              <td><strong>Card media ratio</strong></td>
+              <td>Square (1:1) · Contain within pedestal</td>
+              <td>Landscape (4:3) · Contain within pedestal</td>
+            </tr>
+            <tr>
+              <td><strong>Geometry &amp; icons</strong></td>
+              <td>0px media / 2px button radii · Sharp corners</td>
+              <td>6px media / 4px button radii · Rounded corners</td>
+            </tr>
+            <tr>
+              <td><strong>Header &amp; Footer schemes</strong></td>
+              <td>Light alabaster header (<code>scheme-1</code>) &amp; surface footer (<code>scheme-2</code>)</td>
+              <td>Obsidian dark header &amp; footer (<code>scheme-3</code>)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="five-step-quickstart">5-Step Quick Start After Installation</h2>
+      <ol class="timeline">
+        <li class="timeline__item">
+          <span class="timeline__num">01</span>
+          <div class="timeline__content">
+            <strong class="timeline__title">Choose your starting preset</strong>
+            <div class="timeline__body">Open <strong>Online Store → Themes → Customize → Theme settings</strong> and confirm your active preset (<strong>Caliber</strong> or <strong>Piston</strong>), upload your <strong>Logo image</strong> in the <strong>Header</strong> section, and add your <strong>Favicon image</strong>.</div>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__num">02</span>
+          <div class="timeline__content">
+            <strong class="timeline__title">Verify navigation menus</strong>
+            <div class="timeline__body">In <strong>Content → Menus</strong> (or <strong>Online Store → Navigation</strong>), make sure <code>main-menu</code> is connected in <strong>Header → Menu</strong>, <code>footer</code> is connected in <strong>Footer → Menu</strong>, and <code>customer-account-main-menu</code> is configured for <code>&lt;shopify-account&gt;</code>.</div>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__num">03</span>
+          <div class="timeline__content">
+            <strong class="timeline__title">Enable SKU search &amp; Search &amp; Discovery filters</strong>
+            <div class="timeline__body">In <strong>Theme settings → Search behavior</strong>, keep <strong>Include SKU and barcode fields in predictive search</strong> checked. Install Shopify's free <strong>Search &amp; Discovery</strong> app to publish faceted collection filters and native color swatches.</div>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__num">04</span>
+          <div class="timeline__content">
+            <strong class="timeline__title">Set up product metafields for specs &amp; PDFs</strong>
+            <div class="timeline__body">In <strong>Settings → Custom data → Products</strong>, create the discrete metafields you want to display (for example <code>custom.mpn</code>, <code>custom.voltage</code>, <code>specs.documents</code>) and map them inside the <strong>Technical specifications</strong> and <strong>PDF documentation</strong> blocks on your product template.</div>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__num">05</span>
+          <div class="timeline__content">
+            <strong class="timeline__title">Publish your Quick Order page</strong>
+            <div class="timeline__body">In <strong>Online Store → Pages</strong>, create a page titled <em>Quick Order</em> and assign the <strong><code>page.quick-order</code></strong> theme template so B2B and repeat buyers can order from a table or paste <code>SKU, qty</code> lists.</div>
+          </div>
+        </li>
+      </ol>
+
+      <h2 id="core-guides">Explore the Documentation</h2>
+      <div class="guide-directory">
+        <div>
+          <p class="guide-group__label">Getting Started</p>
+          <div class="guide-list guide-list--two">
+            <a class="guide-row" href="media-guide/">
+              <div>
+                <span class="guide-row__num">02 · Media &amp; CLS</span>
+                <span class="guide-row__title">Image Sizes &amp; Media Guide</span>
+                <span class="guide-row__desc">Recommended pixel dimensions, aspect ratios per section, and keeping CLS ≈ 0 across mixed photography.</span>
+              </div>
+              <svg class="guide-row__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a class="guide-row" href="design-system/">
+              <div>
+                <span class="guide-row__num">03 · Design System</span>
+                <span class="guide-row__title">Color Schemes &amp; Typography</span>
+                <span class="guide-row__desc">Configure 6 WCAG-verified color schemes, font_picker pairings, corner geometry, and native Custom CSS.</span>
+              </div>
+              <svg class="guide-row__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <p class="guide-group__label">Catalog &amp; B2B Features</p>
+          <div class="guide-list guide-list--two">
+            <a class="guide-row" href="catalog-search-filters/">
+              <div>
+                <span class="guide-row__num">04 · Catalog &amp; Search</span>
+                <span class="guide-row__title">Large Catalogs (500+ SKUs), Filters &amp; Search</span>
+                <span class="guide-row__desc">Grid/List toggle, pagination modes, subcollections, SKU predictive search, and Search &amp; Discovery setup.</span>
+              </div>
+              <svg class="guide-row__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a class="guide-row" href="specs-and-pdfs/">
+              <div>
+                <span class="guide-row__num">05 · Specs &amp; PDFs</span>
+                <span class="guide-row__title">Technical Specs Table &amp; Downloadable PDFs</span>
+                <span class="guide-row__desc">Copy-paste metafield mappings, JSON specs, Shopify Files uploads, and external datasheet links.</span>
+              </div>
+              <svg class="guide-row__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a class="guide-row" href="product-comparator/">
+              <div>
+                <span class="guide-row__num">06 · Comparison</span>
+                <span class="guide-row__title">Side-by-Side Technical Comparator</span>
+                <span class="guide-row__desc">Compare up to 5 products side by side, configure 20 metafield rows, and highlight differences.</span>
+              </div>
+              <svg class="guide-row__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a class="guide-row" href="quick-order/">
+              <div>
+                <span class="guide-row__num">07 · Quick Order</span>
+                <span class="guide-row__title">Quick Order List &amp; Bulk SKU Paste</span>
+                <span class="guide-row__desc">Configure <code>page.quick-order</code>, spreadsheet pasting, and native B2B quantity rules and volume pricing.</span>
+              </div>
+              <svg class="guide-row__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a class="guide-row" href="product-merchandising-i18n/">
+              <div>
+                <span class="guide-row__num">08 · PDP &amp; i18n</span>
+                <span class="guide-row__title">Product Page, Merchandising &amp; i18n</span>
+                <span class="guide-row__desc">Combined Listings, Local Pickup, honest stock/countdowns, Image hotspots, Before &amp; after, and RTL.</span>
+              </div>
+              <svg class="guide-row__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <p class="guide-group__label">Maintenance &amp; Support</p>
+          <div class="guide-list guide-list--two">
+            <a class="guide-row" href="updating-and-troubleshooting/">
+              <div>
+                <span class="guide-row__num">09 · Updates &amp; FAQ</span>
+                <span class="guide-row__title">Updating Your Theme &amp; Troubleshooting</span>
+                <span class="guide-row__desc">Safe 4-step update workflow and resolutions for metafield CSV imports, swatches, and 5,000-SKU filters.</span>
+              </div>
+              <svg class="guide-row__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a class="guide-row" href="support/">
+              <div>
+                <span class="guide-row__num">11 · Merchant Support</span>
+                <span class="guide-row__title">Support Policy &amp; Contact</span>
+                <span class="guide-row__desc">Response SLA, support coverage matrix, and direct ticket portal for verified Caliber stores.</span>
+              </div>
+              <svg class="guide-row__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
       <nav class="doc-pager" aria-label="Guide pagination">
         <div></div>
         <a class="pager-link pager-link--next" href="./media-guide/">
           <span class="pager-link__dir">Next</span>
-          <span class="pager-link__title">Image Sizes & Media Guide</span>
+          <span class="pager-link__title">Image Sizes &amp; Media Guide</span>
         </a>
       </nav>
     </main>
@@ -184,7 +431,7 @@
     <aside class="docs-toc" aria-label="On this page">
       <p class="docs-toc__title">On this page</p>
       <ul class="toc-list">
-        <li><a class="toc-link" href="#presets-overview">Two Presets Included: Caliber & Piston</a></li>
+        <li><a class="toc-link" href="#presets-overview">Two Presets Included: Caliber &amp; Piston</a></li>
         <li><a class="toc-link" href="#five-step-quickstart">5-Step Quick Start After Installation</a></li>
         <li><a class="toc-link" href="#core-guides">Explore the Documentation</a></li>
       </ul>
@@ -193,7 +440,7 @@
 
   <footer class="site-footer">
     <div class="site-footer__inner">
-      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Syphus</div>
+      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Arturo Villalvazo</div>
       <div class="site-footer__links">
         <a href="./">Overview</a>
         <a href="./specs-and-pdfs/">Specs &amp; PDFs</a>
@@ -207,9 +454,9 @@
   <dialog id="docs-search-dialog" class="search-dialog" aria-labelledby="docs-search-label">
     <div class="search-dialog__header">
       <label id="docs-search-label" class="visually-hidden" for="docs-search-input">Search Caliber documentation</label>
-      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-        <circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M12.25 12.25L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+      <svg class="search-dialog__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
       </svg>
       <input
         id="docs-search-input"
@@ -221,6 +468,14 @@
       <button type="button" class="search-dialog__close" data-search-close>Esc</button>
     </div>
     <div id="docs-search-results" class="search-dialog__results" role="listbox" aria-label="Search results"></div>
+    <div class="search-dialog__footer">
+      <div class="search-dialog__hints">
+        <span>↑↓ Navigate</span>
+        <span>↵ Open</span>
+        <span>Esc Close</span>
+      </div>
+      <span>Caliber v1.0.0</span>
+    </div>
   </dialog>
 </body>
 </html>

@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Side-by-Side Technical Comparator — Caliber Docs</title>
   <meta name="description" content="How to enable Caliber side-by-side product comparison for up to 5 products, configure 20 metafield rows, and use Show differences only.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="stylesheet" href="../assets/docs.css">
   <script src="../assets/docs.js" defer></script>
@@ -23,26 +26,34 @@
           aria-controls="docs-sidebar"
           aria-label="Toggle documentation menu"
         >
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5H15.5M2.5 9H15.5M2.5 13.5H15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
           </svg>
         </button>
 
         <a class="brand-link" href="../">
-          <span class="brand-mark" aria-hidden="true">C</span>
-          <span>Caliber Docs</span>
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <rect width="22" height="22" rx="2" fill="#141413"/>
+              <path d="M13 6.5H8.75C7.231 6.5 6 7.731 6 9.25V12.75C6 14.269 7.231 15.5 8.75 15.5H13" stroke="#F7F6F2" stroke-width="1.65" stroke-linecap="square"/>
+              <rect x="14" y="13.5" width="2.5" height="2.5" fill="#B8291D"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">Caliber</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-sub">Docs</span>
         </a>
         <span class="version-pill">v1.0.0</span>
       </div>
 
       <div class="site-header__actions">
         <button type="button" class="search-trigger" data-search-open aria-label="Search documentation">
-          <span style="display:inline-flex;align-items:center;gap:0.45rem;">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <span class="search-trigger__inner">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
               <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
             </svg>
-            <span class="search-trigger__label">Search docs...</span>
+            <span class="search-trigger__label">Search documentation...</span>
           </span>
           <span class="kbd">Ctrl K</span>
         </button>
@@ -58,27 +69,27 @@
       <div class="sidebar-group">
         <p class="sidebar-group__title">Getting Started</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../index.html">Overview & Quick Start</a></li>
-          <li><a class="sidebar-link" href="../media-guide/">Image Sizes & Media Guide</a></li>
-          <li><a class="sidebar-link" href="../design-system/">Color Schemes & Typography</a></li>
+          <li><a class="sidebar-link" href="../index.html">Overview &amp; Quick Start</a></li>
+          <li><a class="sidebar-link" href="../media-guide/">Image Sizes &amp; Media Guide</a></li>
+          <li><a class="sidebar-link" href="../design-system/">Color Schemes &amp; Typography</a></li>
         </ul>
       </div>
       <div class="sidebar-group">
-        <p class="sidebar-group__title">Catalog & B2B Features</p>
+        <p class="sidebar-group__title">Catalog &amp; B2B Features</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../catalog-search-filters/">Large Catalogs, Filters & Search</a></li>
-          <li><a class="sidebar-link" href="../specs-and-pdfs/">Technical Specs & PDFs</a></li>
+          <li><a class="sidebar-link" href="../catalog-search-filters/">Large Catalogs, Filters &amp; Search</a></li>
+          <li><a class="sidebar-link" href="../specs-and-pdfs/">Technical Specs &amp; PDFs</a></li>
           <li><a class="sidebar-link" href="../product-comparator/" aria-current="page">Side-by-Side Comparator</a></li>
-          <li><a class="sidebar-link" href="../quick-order/">Quick Order & Bulk SKU Paste</a></li>
-          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising & i18n</a></li>
+          <li><a class="sidebar-link" href="../quick-order/">Quick Order &amp; Bulk SKU Paste</a></li>
+          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising &amp; i18n</a></li>
         </ul>
       </div>
       <div class="sidebar-group">
-        <p class="sidebar-group__title">Maintenance & Support</p>
+        <p class="sidebar-group__title">Maintenance &amp; Support</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../updating-and-troubleshooting/">Updating & Troubleshooting</a></li>
+          <li><a class="sidebar-link" href="../updating-and-troubleshooting/">Updating &amp; Troubleshooting</a></li>
           <li><a class="sidebar-link" href="../changelog/">Changelog</a></li>
-          <li><a class="sidebar-link" href="../support/">Support & Contact</a></li>
+          <li><a class="sidebar-link" href="../support/">Support &amp; Contact</a></li>
         </ul>
       </div>
     </aside>
@@ -92,28 +103,38 @@
       <span class="doc-eyebrow">06 · Product Comparison</span>
       <h1>Side-by-Side Technical Comparator</h1>
       <p class="doc-lead">Let buyers compare up to 5 tools or replacement parts side by side using the exact same specification fields as your product pages.</p>
+
       <h2 id="enable-comparator">1. Enable Global Comparison Settings</h2>
-<ol>
-  <li>Open <strong>Theme settings → Product comparison</strong> and check <strong>Enable side-by-side product comparison</strong>.</li>
-  <li>Set <strong>Maximum products to compare</strong> between <code>3</code> and <code>5</code> (default <code>5</code>).</li>
-  <li>Optionally check <strong>Highlight differing specifications by default</strong> so rows with different values across selected products stand out immediately.</li>
-  <li>Ensure <strong>Enable product compare toggle</strong> is checked under <strong>Theme settings → Product cards</strong> and <strong>Show compare toggle button</strong> is enabled inside your product page <strong>Buy buttons</strong> block.</li>
-</ol>
+      <ol>
+        <li>Open <strong>Theme settings → Product comparison</strong> and check <strong>Enable side-by-side product comparison</strong>.</li>
+        <li>Set <strong>Maximum products to compare</strong> between <code>3</code> and <code>5</code> (default <code>5</code>).</li>
+        <li>Optionally check <strong>Highlight differing specifications by default</strong> so rows with different values across selected products stand out immediately.</li>
+        <li>Ensure <strong>Enable product compare toggle</strong> is checked under <strong>Theme settings → Product cards</strong> and <strong>Show compare toggle button</strong> is enabled inside your product page <strong>Buy buttons</strong> block.</li>
+      </ol>
 
-<h2 id="configure-compare-drawer">2. Configure the Product Comparison Drawer Section</h2>
-<p>The <strong>Product comparison drawer</strong> section (rendered globally) controls which rows appear inside the comparison modal:</p>
-<ul>
-  <li><strong>Core product rows:</strong> Toggle <strong>Show brand row</strong>, <strong>Show SKU row</strong>, <strong>Show weight row</strong>, and <strong>Show availability row</strong>.</li>
-  <li><strong>Specification metafield rows:</strong> Enter up to <strong>20 lines</strong> using <code>Label | namespace.key</code> or <code>Group | Label : namespace.key</code>.</li>
-  <li><strong>Supplemental sources:</strong> Keep <strong>JSON specification metafield</strong> set to <code>specs.rows</code> and <strong>Metaobject list metafield</strong> set to <code>specs.metaobject_rows</code> so product-level JSON or metaobject specs align across columns too.</li>
-</ul>
+      <h2 id="configure-compare-drawer">2. Configure the Product Comparison Drawer Section</h2>
+      <p>The <strong>Product comparison drawer</strong> section (rendered globally) controls which rows appear inside the comparison modal:</p>
+      <ul>
+        <li><strong>Core product rows:</strong> Toggle <strong>Show brand row</strong>, <strong>Show SKU row</strong>, <strong>Show weight row</strong>, and <strong>Show availability row</strong>.</li>
+        <li><strong>Specification metafield rows:</strong> Enter up to <strong>20 lines</strong> using <code>Label | namespace.key</code> or <code>Group | Label : namespace.key</code>.</li>
+        <li><strong>Supplemental sources:</strong> Keep <strong>JSON specification metafield</strong> set to <code>specs.rows</code> and <strong>Metaobject list metafield</strong> set to <code>specs.metaobject_rows</code> so product-level JSON or metaobject specs align across columns too.</li>
+      </ul>
 
-<div class="code-block">
-  <div class="code-block__header">
-    <span>Example · Specification metafield rows (Compare Drawer)</span>
-    <button type="button" class="code-block__copy" data-copy-btn>Copy</button>
-  </div>
-  <pre><code>MPN | custom.mpn
+      <div class="code-block">
+        <div class="code-block__header">
+          <span>Example · Specification metafield rows (Compare Drawer)</span>
+          <button type="button" class="code-block__copy" data-copy-btn>
+            <svg class="icon-copy" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <rect x="5.5" y="5.5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10.5 5.5V3.5C10.5 2.948 10.052 2.5 9.5 2.5H3.5C2.948 2.5 2.5 2.948 2.5 3.5V9.5C2.5 10.052 2.948 10.5 3.5 10.5H5.5" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            <svg class="icon-check" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3.5 8.25L6.5 11.25L12.5 5.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+            </svg>
+            <span data-copy-label>Copy</span>
+          </button>
+        </div>
+        <pre><code>MPN | custom.mpn
 Voltage | custom.voltage
 Drive size | custom.drive_size
 Overall length | custom.overall_length
@@ -125,23 +146,24 @@ Part tier | custom.part_tier
 Position | custom.position
 Bolt pattern | custom.bolt_pattern
 Wheel diameter | custom.wheel_diameter</code></pre>
-</div>
+      </div>
 
-<h2 id="buyer-workflow">3. How Buyers Use the Comparator</h2>
-<ul>
-  <li><strong>Floating compare dock:</strong> Clicking <strong>Compare</strong> on any product card or product page adds the item to a persistent floating dock (automatically positioned above the Sticky Add-to-Cart bar on product pages).</li>
-  <li><strong>Sticky attribute column &amp; missing values:</strong> When opening <strong>Compare now</strong>, the left attribute column stays sticky during horizontal scrolling on mobile and desktop (with full RTL mirroring). Attributes missing on one product render a clean <code>—</code> dash.</li>
-  <li><strong>Show differences only:</strong> Checking <strong>Show differences only</strong> in the modal header hides identical specification rows so buyers focus strictly on what differentiates the compared SKUs.</li>
-  <li><strong>Direct add to bag:</strong> Buyers can add any simple product straight into the cart drawer from its comparison column, or jump to the product page to pick variants.</li>
-</ul>
+      <h2 id="buyer-workflow">3. How Buyers Use the Comparator</h2>
+      <ul>
+        <li><strong>Floating compare dock:</strong> Clicking <strong>Compare</strong> on any product card or product page adds the item to a persistent floating dock (automatically positioned above the Sticky Add-to-Cart bar on product pages).</li>
+        <li><strong>Sticky attribute column &amp; missing values:</strong> When opening <strong>Compare now</strong>, the left attribute column stays sticky during horizontal scrolling on mobile and desktop (with full RTL mirroring). Attributes missing on one product render a clean <code>—</code> dash.</li>
+        <li><strong>Show differences only:</strong> Checking <strong>Show differences only</strong> in the modal header hides identical specification rows so buyers focus strictly on what differentiates the compared SKUs.</li>
+        <li><strong>Direct add to bag:</strong> Buyers can add any simple product straight into the cart drawer from its comparison column, or jump to the product page to pick variants.</li>
+      </ul>
+
       <nav class="doc-pager" aria-label="Guide pagination">
         <a class="pager-link" href="../specs-and-pdfs/">
           <span class="pager-link__dir">Previous</span>
-          <span class="pager-link__title">Technical Specs & PDFs</span>
+          <span class="pager-link__title">Technical Specs &amp; PDFs</span>
         </a>
         <a class="pager-link pager-link--next" href="../quick-order/">
           <span class="pager-link__dir">Next</span>
-          <span class="pager-link__title">Quick Order & Bulk SKU Paste</span>
+          <span class="pager-link__title">Quick Order &amp; Bulk SKU Paste</span>
         </a>
       </nav>
     </main>
@@ -158,7 +180,7 @@ Wheel diameter | custom.wheel_diameter</code></pre>
 
   <footer class="site-footer">
     <div class="site-footer__inner">
-      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Syphus</div>
+      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Arturo Villalvazo</div>
       <div class="site-footer__links">
         <a href="../">Overview</a>
         <a href="../specs-and-pdfs/">Specs &amp; PDFs</a>
@@ -172,9 +194,9 @@ Wheel diameter | custom.wheel_diameter</code></pre>
   <dialog id="docs-search-dialog" class="search-dialog" aria-labelledby="docs-search-label">
     <div class="search-dialog__header">
       <label id="docs-search-label" class="visually-hidden" for="docs-search-input">Search Caliber documentation</label>
-      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-        <circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M12.25 12.25L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+      <svg class="search-dialog__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
       </svg>
       <input
         id="docs-search-input"
@@ -186,6 +208,14 @@ Wheel diameter | custom.wheel_diameter</code></pre>
       <button type="button" class="search-dialog__close" data-search-close>Esc</button>
     </div>
     <div id="docs-search-results" class="search-dialog__results" role="listbox" aria-label="Search results"></div>
+    <div class="search-dialog__footer">
+      <div class="search-dialog__hints">
+        <span>↑↓ Navigate</span>
+        <span>↵ Open</span>
+        <span>Esc Close</span>
+      </div>
+      <span>Caliber v1.0.0</span>
+    </div>
   </dialog>
 </body>
 </html>

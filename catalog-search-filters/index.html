@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Large Catalogs (500+ SKUs), Filters & Search — Caliber Docs</title>
-  <meta name="description" content="Configure fixed grid columns, Grid/List view toggle, pagination styles, subcollections, SKU predictive search, and Shopify Search & Discovery.">
+  <title>Large Catalogs (500+ SKUs), Filters &amp; Search — Caliber Docs</title>
+  <meta name="description" content="Configure fixed grid columns, Grid/List view toggle, pagination styles, subcollections, SKU predictive search, and Shopify Search &amp; Discovery.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="stylesheet" href="../assets/docs.css">
   <script src="../assets/docs.js" defer></script>
@@ -23,26 +26,34 @@
           aria-controls="docs-sidebar"
           aria-label="Toggle documentation menu"
         >
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/>
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M2.5 4.5H15.5M2.5 9H15.5M2.5 13.5H15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
           </svg>
         </button>
 
         <a class="brand-link" href="../">
-          <span class="brand-mark" aria-hidden="true">C</span>
-          <span>Caliber Docs</span>
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <rect width="22" height="22" rx="2" fill="#141413"/>
+              <path d="M13 6.5H8.75C7.231 6.5 6 7.731 6 9.25V12.75C6 14.269 7.231 15.5 8.75 15.5H13" stroke="#F7F6F2" stroke-width="1.65" stroke-linecap="square"/>
+              <rect x="14" y="13.5" width="2.5" height="2.5" fill="#B8291D"/>
+            </svg>
+          </span>
+          <span class="brand-wordmark">Caliber</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-sub">Docs</span>
         </a>
         <span class="version-pill">v1.0.0</span>
       </div>
 
       <div class="site-header__actions">
         <button type="button" class="search-trigger" data-search-open aria-label="Search documentation">
-          <span style="display:inline-flex;align-items:center;gap:0.45rem;">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <span class="search-trigger__inner">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
               <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
             </svg>
-            <span class="search-trigger__label">Search docs...</span>
+            <span class="search-trigger__label">Search documentation...</span>
           </span>
           <span class="kbd">Ctrl K</span>
         </button>
@@ -58,27 +69,27 @@
       <div class="sidebar-group">
         <p class="sidebar-group__title">Getting Started</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../index.html">Overview & Quick Start</a></li>
-          <li><a class="sidebar-link" href="../media-guide/">Image Sizes & Media Guide</a></li>
-          <li><a class="sidebar-link" href="../design-system/">Color Schemes & Typography</a></li>
+          <li><a class="sidebar-link" href="../index.html">Overview &amp; Quick Start</a></li>
+          <li><a class="sidebar-link" href="../media-guide/">Image Sizes &amp; Media Guide</a></li>
+          <li><a class="sidebar-link" href="../design-system/">Color Schemes &amp; Typography</a></li>
         </ul>
       </div>
       <div class="sidebar-group">
-        <p class="sidebar-group__title">Catalog & B2B Features</p>
+        <p class="sidebar-group__title">Catalog &amp; B2B Features</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../catalog-search-filters/" aria-current="page">Large Catalogs, Filters & Search</a></li>
-          <li><a class="sidebar-link" href="../specs-and-pdfs/">Technical Specs & PDFs</a></li>
+          <li><a class="sidebar-link" href="../catalog-search-filters/" aria-current="page">Large Catalogs, Filters &amp; Search</a></li>
+          <li><a class="sidebar-link" href="../specs-and-pdfs/">Technical Specs &amp; PDFs</a></li>
           <li><a class="sidebar-link" href="../product-comparator/">Side-by-Side Comparator</a></li>
-          <li><a class="sidebar-link" href="../quick-order/">Quick Order & Bulk SKU Paste</a></li>
-          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising & i18n</a></li>
+          <li><a class="sidebar-link" href="../quick-order/">Quick Order &amp; Bulk SKU Paste</a></li>
+          <li><a class="sidebar-link" href="../product-merchandising-i18n/">Product Page, Merchandising &amp; i18n</a></li>
         </ul>
       </div>
       <div class="sidebar-group">
-        <p class="sidebar-group__title">Maintenance & Support</p>
+        <p class="sidebar-group__title">Maintenance &amp; Support</p>
         <ul class="sidebar-nav">
-          <li><a class="sidebar-link" href="../updating-and-troubleshooting/">Updating & Troubleshooting</a></li>
+          <li><a class="sidebar-link" href="../updating-and-troubleshooting/">Updating &amp; Troubleshooting</a></li>
           <li><a class="sidebar-link" href="../changelog/">Changelog</a></li>
-          <li><a class="sidebar-link" href="../support/">Support & Contact</a></li>
+          <li><a class="sidebar-link" href="../support/">Support &amp; Contact</a></li>
         </ul>
       </div>
     </aside>
@@ -89,61 +100,63 @@
         <span aria-hidden="true">/</span>
         <span>Large Catalogs (500+ SKUs), Filters &amp; Search</span>
       </nav>
-      <span class="doc-eyebrow">04 · Catalog & Discovery</span>
+      <span class="doc-eyebrow">04 · Catalog &amp; Discovery</span>
       <h1>Large Catalogs (500+ SKUs), Filters &amp; Search</h1>
       <p class="doc-lead">Built to keep 500+ SKU collections scannable on mobile and desktop without layout jumps or slow client-side filtering.</p>
+
       <h2 id="grid-columns-cards">Fixed Columns &amp; Technical Product Cards</h2>
-<p>Open any collection template and click the <strong>Collection catalog</strong> section (or <strong>Search results</strong> on the search template):</p>
-<ul>
-  <li><strong>Products per page:</strong> Choose <code>12</code> to <code>48</code> (default <code>24</code>) for fast server rendering.</li>
-  <li><strong>Number of columns on desktop:</strong> <code>3</code> to <code>5</code> columns (default <code>4</code>).</li>
-  <li><strong>Number of columns on tablet:</strong> <code>2</code> or <code>3</code> columns (default <code>3</code>).</li>
-  <li><strong>Number of columns on mobile:</strong> <code>1</code> or <code>2</code> columns (default <code>1</code>, recommended when SKUs exceed 15 characters).</li>
-</ul>
+      <p>Open any collection template and click the <strong>Collection catalog</strong> section (or <strong>Search results</strong> on the search template):</p>
+      <ul>
+        <li><strong>Products per page:</strong> Choose <code>12</code> to <code>48</code> (default <code>24</code>) for fast server rendering.</li>
+        <li><strong>Number of columns on desktop:</strong> <code>3</code> to <code>5</code> columns (default <code>4</code>).</li>
+        <li><strong>Number of columns on tablet:</strong> <code>2</code> or <code>3</code> columns (default <code>3</code>).</li>
+        <li><strong>Number of columns on mobile:</strong> <code>1</code> or <code>2</code> columns (default <code>1</code>, recommended when SKUs exceed 15 characters).</li>
+      </ul>
 
-<p>Under <strong>Theme settings → Product cards</strong>, control what appears inside each card:</p>
-<ul>
-  <li><strong>Maximum product title lines:</strong> <code>2–4</code> lines (default <code>3</code> so long fitment ranges or <em>Bare Tool / Kit</em> suffixes stay legible).</li>
-  <li><strong>Show vendor</strong>, <strong>Show active variant SKU</strong>, and <strong>Show color swatches</strong>.</li>
-  <li><strong>Show inline specification summary</strong> + <strong>Specification summary metafields:</strong> Enter up to <strong>3 comma-separated</strong> <code>namespace.key</code> pairs (for example <code>specs.card_summary, custom.voltage, custom.drive_size</code>) to display key scalar specs under the title.</li>
-  <li><strong>Custom badge metafield</strong> (default <code>custom.part_tier</code>) and <strong>Custom badge tag prefix</strong> (default <code>badge:</code>) for badges like <code>OEM</code>, <code>Bare Tool</code>, or <code>Kit</code>.</li>
-</ul>
+      <p>Under <strong>Theme settings → Product cards</strong>, control what appears inside each card:</p>
+      <ul>
+        <li><strong>Maximum product title lines:</strong> <code>2–4</code> lines (default <code>3</code> so long fitment ranges or <em>Bare Tool / Kit</em> suffixes stay legible).</li>
+        <li><strong>Show vendor</strong>, <strong>Show active variant SKU</strong>, and <strong>Show color swatches</strong>.</li>
+        <li><strong>Show inline specification summary</strong> + <strong>Specification summary metafields:</strong> Enter up to <strong>3 comma-separated</strong> <code>namespace.key</code> pairs (for example <code>specs.card_summary, custom.voltage, custom.drive_size</code>) to display key scalar specs under the title.</li>
+        <li><strong>Custom badge metafield</strong> (default <code>custom.part_tier</code>) and <strong>Custom badge tag prefix</strong> (default <code>badge:</code>) for badges like <code>OEM</code>, <code>Bare Tool</code>, or <code>Kit</code>.</li>
+      </ul>
 
-<h2 id="grid-list-pagination">Grid / List Toggle &amp; Pagination Modes</h2>
-<ul>
-  <li><strong>Default catalog view</strong> &amp; <strong>Enable grid and list toggle:</strong> Switch between multi-column cards (<code>Grid</code>) and dense horizontal specification rows (<code>List</code>). Buyer preference persists via browser storage.</li>
-  <li><strong>Pagination style:</strong> Choose <strong>Classic page numbers</strong>, <strong>Load more button</strong> (default), or <strong>Infinite scroll</strong>. All modes update <code>?page=N</code> in the browser URL so pressing <strong>Back</strong> from a product page restores the buyer's exact page and scroll position.</li>
-</ul>
+      <h2 id="grid-list-pagination">Grid / List Toggle &amp; Pagination Modes</h2>
+      <ul>
+        <li><strong>Default catalog view</strong> &amp; <strong>Enable grid and list toggle:</strong> Switch between multi-column cards (<code>Grid</code>) and dense horizontal specification rows (<code>List</code>). Buyer preference persists via browser storage.</li>
+        <li><strong>Pagination style:</strong> Choose <strong>Classic page numbers</strong>, <strong>Load more button</strong> (default), or <strong>Infinite scroll</strong>. All modes update <code>?page=N</code> in the browser URL so pressing <strong>Back</strong> from a product page restores the buyer's exact page and scroll position.</li>
+      </ul>
 
-<h2 id="subcollections-limit">Subcollections &amp; Shopify's 5,000-Product Filter Limit</h2>
-<p>Shopify stops returning storefront filter facets on collections exceeding <strong>5,000 products</strong>. Caliber detects empty filter states gracefully (hiding an empty sidebar and keeping sorting intact) and gives you two native ways to split huge catalogs:</p>
-<ol>
-  <li><strong>Subcollection links block:</strong> Add the <strong>Subcollection links</strong> block inside <strong>Collection catalog</strong>. Connect either a <strong>Navigation menu</strong> or a collection-level metafield (<code>custom.subcollections</code>, type <em>List of collections</em>) with optional <strong>Show product count</strong>.</li>
-  <li><strong>Collection catalog → Subcollections menu:</strong> Quick fallback menu displayed above the grid when no block is added.</li>
-  <li><strong>Home page Sidebar index:</strong> In <strong>Featured collection</strong>, switch <strong>Layout style</strong> to <strong>Sidebar index with product grid</strong> and select your category menu.</li>
-</ol>
+      <h2 id="subcollections-limit">Subcollections &amp; Shopify's 5,000-Product Filter Limit</h2>
+      <p>Shopify stops returning storefront filter facets on collections exceeding <strong>5,000 products</strong>. Caliber detects empty filter states gracefully (hiding an empty sidebar and keeping sorting intact) and gives you two native ways to split huge catalogs:</p>
+      <ol>
+        <li><strong>Subcollection links block:</strong> Add the <strong>Subcollection links</strong> block inside <strong>Collection catalog</strong>. Connect either a <strong>Navigation menu</strong> or a collection-level metafield (<code>custom.subcollections</code>, type <em>List of collections</em>) with optional <strong>Show product count</strong>.</li>
+        <li><strong>Collection catalog → Subcollections menu:</strong> Quick fallback menu displayed above the grid when no block is added.</li>
+        <li><strong>Home page Sidebar index:</strong> In <strong>Featured collection</strong>, switch <strong>Layout style</strong> to <strong>Sidebar index with product grid</strong> and select your category menu.</li>
+      </ol>
 
-<h2 id="sku-predictive-search">Predictive Search by SKU, MPN &amp; Barcode</h2>
-<p>Under <strong>Theme settings → Search behavior</strong>, ensure <strong>Enable predictive search suggestions</strong> and <strong>Include SKU and barcode fields in predictive search</strong> are enabled. Caliber queries <code>variants.sku</code> and <code>variants.barcode</code> alongside product titles and types. You can also list top-moving part numbers in <strong>Hero slideshow → Quick SKU search chips</strong> as instant search links.</p>
+      <h2 id="sku-predictive-search">Predictive Search by SKU, MPN &amp; Barcode</h2>
+      <p>Under <strong>Theme settings → Search behavior</strong>, ensure <strong>Enable predictive search suggestions</strong> and <strong>Include SKU and barcode fields in predictive search</strong> are enabled. Caliber queries <code>variants.sku</code> and <code>variants.barcode</code> alongside product titles and types. You can also list top-moving part numbers in <strong>Hero slideshow → Quick SKU search chips</strong> as instant search links.</p>
 
-<h2 id="search-and-discovery">Configuring Shopify Search &amp; Discovery</h2>
-<p>Install the free first-party <strong>Shopify Search &amp; Discovery</strong> app to unlock faceted filtering and visual swatches:</p>
-<ol>
-  <li>Go to <strong>Apps → Search &amp; Discovery → Filters → Edit filters</strong>.</li>
-  <li>Add native filters (<em>Availability</em>, <em>Price</em>, <em>Brand / Vendor</em>, <em>Product type</em>) plus up to 20 discrete product metafields (staying within Shopify's 25-filter limit).</li>
-  <li><strong>Recommended Hardware filters:</strong> <code>custom.part_tier</code>, <code>custom.voltage</code>, <code>custom.drive_size</code>, <code>custom.power_source</code>, <code>custom.system_of_measurement</code>, <code>custom.material</code>, <code>custom.finish</code>, <code>custom.tool_only</code>.</li>
-  <li><strong>Recommended Auto filters:</strong> <code>custom.part_tier</code>, <code>custom.position</code>, <code>custom.bolt_pattern</code>, <code>custom.wheel_diameter</code>, <code>custom.material</code>, <code>custom.finish</code>, <code>custom.emissions_compliant</code>.</li>
-  <li><strong>Native Swatches:</strong> On color/finish options or category metafields, set the filter presentation to <strong>Swatch</strong> inside Search &amp; Discovery. Caliber renders <code>swatch.color</code> and <code>swatch.image</code> automatically on both product cards and filter panels.</li>
-  <li><strong>Synonyms &amp; Complementary products:</strong> Add industry synonyms (for example <code>brake rotor, brake disc</code> or <code>hex key, allen key</code>) and pair accessories under <strong>Recommendations</strong> to power Caliber's <strong>Product recommendations</strong> section.</li>
-</ol>
+      <h2 id="search-and-discovery">Configuring Shopify Search &amp; Discovery</h2>
+      <p>Install the free first-party <strong>Shopify Search &amp; Discovery</strong> app to unlock faceted filtering and visual swatches:</p>
+      <ol>
+        <li>Go to <strong>Apps → Search &amp; Discovery → Filters → Edit filters</strong>.</li>
+        <li>Add native filters (<em>Availability</em>, <em>Price</em>, <em>Brand / Vendor</em>, <em>Product type</em>) plus up to 20 discrete product metafields (staying within Shopify's 25-filter limit).</li>
+        <li><strong>Recommended Hardware filters:</strong> <code>custom.part_tier</code>, <code>custom.voltage</code>, <code>custom.drive_size</code>, <code>custom.power_source</code>, <code>custom.system_of_measurement</code>, <code>custom.material</code>, <code>custom.finish</code>, <code>custom.tool_only</code>.</li>
+        <li><strong>Recommended Auto filters:</strong> <code>custom.part_tier</code>, <code>custom.position</code>, <code>custom.bolt_pattern</code>, <code>custom.wheel_diameter</code>, <code>custom.material</code>, <code>custom.finish</code>, <code>custom.emissions_compliant</code>.</li>
+        <li><strong>Native Swatches:</strong> On color/finish options or category metafields, set the filter presentation to <strong>Swatch</strong> inside Search &amp; Discovery. Caliber renders <code>swatch.color</code> and <code>swatch.image</code> automatically on both product cards and filter panels.</li>
+        <li><strong>Synonyms &amp; Complementary products:</strong> Add industry synonyms (for example <code>brake rotor, brake disc</code> or <code>hex key, allen key</code>) and pair accessories under <strong>Recommendations</strong> to power Caliber's <strong>Product recommendations</strong> section.</li>
+      </ol>
+
       <nav class="doc-pager" aria-label="Guide pagination">
         <a class="pager-link" href="../design-system/">
           <span class="pager-link__dir">Previous</span>
-          <span class="pager-link__title">Color Schemes & Typography</span>
+          <span class="pager-link__title">Color Schemes &amp; Typography</span>
         </a>
         <a class="pager-link pager-link--next" href="../specs-and-pdfs/">
           <span class="pager-link__dir">Next</span>
-          <span class="pager-link__title">Technical Specs & PDFs</span>
+          <span class="pager-link__title">Technical Specs &amp; PDFs</span>
         </a>
       </nav>
     </main>
@@ -151,18 +164,18 @@
     <aside class="docs-toc" aria-label="On this page">
       <p class="docs-toc__title">On this page</p>
       <ul class="toc-list">
-        <li><a class="toc-link" href="#grid-columns-cards">Fixed Columns & Technical Product Cards</a></li>
-        <li><a class="toc-link" href="#grid-list-pagination">Grid / List Toggle & Pagination Modes</a></li>
-        <li><a class="toc-link" href="#subcollections-limit">Subcollections & Shopify's 5,000-Product Filter Limit</a></li>
-        <li><a class="toc-link" href="#sku-predictive-search">Predictive Search by SKU, MPN & Barcode</a></li>
-        <li><a class="toc-link" href="#search-and-discovery">Configuring Shopify Search & Discovery</a></li>
+        <li><a class="toc-link" href="#grid-columns-cards">Fixed Columns &amp; Technical Product Cards</a></li>
+        <li><a class="toc-link" href="#grid-list-pagination">Grid / List Toggle &amp; Pagination Modes</a></li>
+        <li><a class="toc-link" href="#subcollections-limit">Subcollections &amp; Shopify's 5,000-Product Filter Limit</a></li>
+        <li><a class="toc-link" href="#sku-predictive-search">Predictive Search by SKU, MPN &amp; Barcode</a></li>
+        <li><a class="toc-link" href="#search-and-discovery">Configuring Shopify Search &amp; Discovery</a></li>
       </ul>
     </aside>
   </div>
 
   <footer class="site-footer">
     <div class="site-footer__inner">
-      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Syphus</div>
+      <div>Caliber Shopify Theme Documentation · Version 1.0.0 · Author: Arturo Villalvazo</div>
       <div class="site-footer__links">
         <a href="../">Overview</a>
         <a href="../specs-and-pdfs/">Specs &amp; PDFs</a>
@@ -176,9 +189,9 @@
   <dialog id="docs-search-dialog" class="search-dialog" aria-labelledby="docs-search-label">
     <div class="search-dialog__header">
       <label id="docs-search-label" class="visually-hidden" for="docs-search-input">Search Caliber documentation</label>
-      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-        <circle cx="8" cy="8" r="5.5" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M12.25 12.25L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+      <svg class="search-dialog__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M10.75 10.75L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
       </svg>
       <input
         id="docs-search-input"
@@ -190,6 +203,14 @@
       <button type="button" class="search-dialog__close" data-search-close>Esc</button>
     </div>
     <div id="docs-search-results" class="search-dialog__results" role="listbox" aria-label="Search results"></div>
+    <div class="search-dialog__footer">
+      <div class="search-dialog__hints">
+        <span>↑↓ Navigate</span>
+        <span>↵ Open</span>
+        <span>Esc Close</span>
+      </div>
+      <span>Caliber v1.0.0</span>
+    </div>
   </dialog>
 </body>
 </html>
